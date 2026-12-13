@@ -508,7 +508,7 @@
           "label": "Practice set 2 · no verified paper",
           "questions": [
             "Explain the construction and working of a He–Ne laser with an energy-level diagram.",
-            "Set up the time-independent Schrödinger equation for a particle in a box and find its eigenfunctions."
+            "Compare the time-dependent and time-independent Schrödinger equations."
           ]
         }
       ]
@@ -921,7 +921,7 @@
             "Cement, concrete, bricks and steel",
             "Material properties",
             "Construction materials",
-            "Sustainable construction"
+            "FRP and composite materials"
           ],
           "example": {
             "question": "Why might a designer use steel reinforcement near the bottom of a simply supported concrete beam under gravity loading at midspan?",
@@ -948,9 +948,9 @@
           "title": "Civil module 3 · Surveying",
           "topics": [
             "Principles of surveying",
-            "Chain and compass surveying",
+            "Baselines and offsets",
             "Levelling",
-            "Theodolite basics",
+            "Plane table surveying",
             "Contours and applications"
           ],
           "example": {
@@ -964,8 +964,8 @@
           "topics": [
             "Laws of thermodynamics",
             "IC engines",
-            "Steam and gas turbines",
-            "Hydraulic and thermal power plants",
+            "Two-stroke and four-stroke engines",
+            "Gas, thermal and nuclear power plants",
             "Automobiles"
           ],
           "example": {
@@ -1014,10 +1014,10 @@
           "title": "Environment and Sustainability",
           "topics": [
             "Environment and ecology",
-            "Natural resources",
-            "Sustainable development",
-            "Energy demand",
-            "Environmental impact"
+            "Types of environment",
+            "Segments of environment",
+            "Environmental pollution",
+            "Ecosystem components"
           ],
           "example": {
             "question": "Classify algae, grazing fish and dissolved oxygen as biotic or abiotic in a pond.",
@@ -1059,10 +1059,10 @@
           "title": "Air Pollution",
           "topics": [
             "Air pollutants and sources",
-            "Effects on health and environment",
-            "Particulate control",
-            "Gaseous pollutant control",
-            "Air quality"
+            "Acid rain",
+            "Greenhouse effect",
+            "Global warming",
+            "Control of air pollution"
           ],
           "example": {
             "question": "How can burning sulfur-containing fuel contribute to acidic deposition?",
@@ -1074,8 +1074,8 @@
           "title": "Water and Soil Pollution",
           "topics": [
             "Water pollutants and sources",
-            "Water quality parameters",
-            "Wastewater treatment",
+            "Waterborne diseases",
+            "Activated sludge process",
             "Soil pollution",
             "Remediation and prevention"
           ],

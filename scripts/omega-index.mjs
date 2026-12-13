@@ -23,12 +23,32 @@ function example([question, solution, template, expected, computed]) {
 }
 // Retain the source sets as provenance but repair misleading or off-syllabus prompts.
 const corrections = new Map([
+  ["Set up the time-independent Schrödinger equation for a particle in a box and find its eigenfunctions.",
+    "Compare the time-dependent and time-independent Schrödinger equations."],
   ["Explain call by value and call by reference with a swap example.",
     "C passes arguments by value. Explain how passing pointer values allows a swap function to modify the caller’s variables."],
   ["Find the image of a circle in the z-plane under a given complex transformation.",
     "Use De Moivre’s theorem to find all three cube roots of unity and plot them."],
   ["Verify the Cayley–Hamilton theorem for a 3×3 matrix and use it to find A⁻¹.",
     "Verify the Cayley–Hamilton theorem for a nonsingular 3×3 matrix A and use it to find A⁻¹."],
+]);
+// Review against master PDF positions 44–47.
+const topicCorrections = new Map([
+  ["Sustainable construction", "FRP and composite materials"],
+  ["Chain and compass surveying", "Baselines and offsets"],
+  ["Theodolite basics", "Plane table surveying"],
+  ["Steam and gas turbines", "Two-stroke and four-stroke engines"],
+  ["Hydraulic and thermal power plants", "Gas, thermal and nuclear power plants"],
+  ["Natural resources", "Types of environment"],
+  ["Sustainable development", "Segments of environment"],
+  ["Energy demand", "Environmental pollution"],
+  ["Environmental impact", "Ecosystem components"],
+  ["Effects on health and environment", "Acid rain"],
+  ["Particulate control", "Greenhouse effect"],
+  ["Gaseous pollutant control", "Global warming"],
+  ["Air quality", "Control of air pollution"],
+  ["Water quality parameters", "Waterborne diseases"],
+  ["Wastewater treatment", "Activated sludge process"],
 ]);
 const subjects = [...original, ...additions].filter(s => s.branch === "first").map(s => {
   const {id, code} = s;
@@ -40,6 +60,7 @@ const subjects = [...original, ...additions].filter(s => s.branch === "first").m
     id, code, title: pdf.name, pdfUrl: "/" + pdf.localPdf, pages: pdf.masterPdfPages,
     units: s.units.map(({title, topics}, i) => {
       assert(topics.length && topics.every(t => typeof t === "string" && t.trim()));
+      if (id === "bcme" || id === "eeeenv") topics = topics.map(t => topicCorrections.get(t) ?? t);
       if (id === "bcme") title = (i < 3 ? "Civil module " + (i+1) : "Mechanical unit " + (i-2)) + " · " + title;
       return {title, topics, example: example(examples[id][i])};
     }),
