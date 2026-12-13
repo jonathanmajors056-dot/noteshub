@@ -1,12 +1,25 @@
-# BLOCKED · free candidate verified locally
+# NotesHub launch status
 
-2026-12-13 UTC. Candidate dfb2fd9 on codex/omega. See EVIDENCE.md and AGENT_HANDOFF.md.
+Updated: 2026-12-13
 
-| Target | Known state |
-|---|---|
-| https://noteshub-qa.pages.dev/ | Host unreachable from Cloud. No verified deployment. |
-| https://noteshub-3g0.pages.dev/ | Current commit, deployment ID, Worker version, checkout and bindings unknown. |
-| Local free preview | 11 subjects, 55 worked examples, 18 revision prompt sets, subject PDFs and full syllabus, topic search and local progress. No payment interface or private content. |
-| Paid release | Disabled in candidate. See PAYMENT_RELEASE_REVIEW.md. |
+## Current classification
 
-No hosted launch claimed. See BLOCKERS.md for access requirements. Next verify Cloudflare account, project identities, aliases, existing callback routes, current deployments and rollback IDs, then stage only the free candidate in isolation under docs/OMEGA_RELEASE.md. Check hours and dates against an official university notice before publishing them.
+**FREE LIVE candidate verified and hosted; paid release remains gated.**
+
+- Free preview: https://9dbbcdb1.noteshub-qa.pages.dev
+- Stable preview alias: https://codex-omega-free.noteshub-qa.pages.dev
+- Root and `/guide.json` return HTTP 200.
+- The candidate contains no payment UI or private content delivery. Its payment config fails closed with HTTP 503.
+- Local desktop and mobile browser verification passed for 11 subjects, 55 worked sections, 18 practice sets, search, progress isolation/reload, PDFs and fallback behavior.
+- Paid production remains at https://noteshub-3g0.pages.dev/ and was not replaced by the free candidate.
+
+## Remaining paid gates
+
+- Authoritative price confirmation: production is configured for ₹1.00 (`RAZORPAY_AMOUNT=100`), while the brief conditionally mentions ₹99.
+- Qualified academic review: automated structural checks report 0/50 independently verified publication-ready units.
+- Official first-year examination timetable artifact remains unavailable.
+
+## Synchronization
+
+- Branch: `codex/omega`
+- Latest synchronized commit: `72c8ab7` plus the free-candidate deployment metadata recorded in `EVIDENCE.md`.

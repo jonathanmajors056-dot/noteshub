@@ -1,3 +1,9 @@
-# External dependencies
-Cloud proxy denied QA, production, Cloudflare API and university requests. Wrangler unauthenticated. Apply the environment draft with a project-scoped token using secure settings, publish and repeat health checks. Confirm exact project identities and rollback targets before deployment.
-Paid release also requires confirmed price, authenticated test buyer, provider Test Mode and infrastructure evidence. No phone or OTP access needed for free revision.
+# NotesHub blockers
+
+Updated: 2026-12-13
+
+1. **Academic publication review:** automated checks cannot certify factual or mathematical correctness; current independently verified publication-ready count is 0/50.
+2. **Price decision:** authoritative production configuration reports ₹1.00, while the proposed ₹99 price is not confirmed by an authoritative product record.
+3. **Official timetable:** no verifiable official DBATU first-year examination timetable artifact is available.
+
+The free candidate is safely hosted with checkout disabled. These gates prevent claiming fully reviewed paid-live status.
