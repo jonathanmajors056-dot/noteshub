@@ -9,10 +9,10 @@ from pathlib import Path
 from socket import socket
 
 root = Path(__file__).resolve().parents[1]
-port = 8789
-base = f"http://127.0.0.1:{port}"
 with socket() as probe:
-    probe.bind(("127.0.0.1", port))
+    probe.bind(("127.0.0.1", 0))
+    port = probe.getsockname()[1]
+base = f"http://127.0.0.1:{port}"
 
 def check(path, status, method="GET"):
     req = Request(base + path, method=method, headers={"Origin": base})
