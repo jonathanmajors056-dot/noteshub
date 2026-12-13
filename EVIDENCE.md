@@ -18,3 +18,5 @@
 - Actual repository-scoped local analysis completed through `/api/chat` in 14,962 ms: 1,142 prompt tokens, 155 generated tokens. Ollama logs confirmed CUDA on the RTX 3050 and approximately 49 generated tokens/second. The model returned structured release-risk and deterministic-check recommendations; output was advisory and not accepted as release proof.
 - After synchronizing remote OMEGA work at `2267668` and local evidence at `c254c84`, `npm run test:noteshub`, typecheck, lint and diff checks all passed on clean `codex/omega`.
 - Repository inspection found no `.github/workflows` directory, so no existing GitHub Actions executor is available as a remote fallback.
+- Fixed `scripts/prepare_free.py` to read/write UTF-8 explicitly on Windows; free release preparation now passes.
+- `scripts/test-omega-browser.py` passed against the local free release at both 1366x768 and 360x800: 11 subjects, 11 subject PDFs plus master, 55 worked sections, 18 practice sets, search, progress isolation/reload, free UI, and PDF fallback without storage.
