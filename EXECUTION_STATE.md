@@ -67,5 +67,5 @@ Updated: 2026-12-13
 - The private repository `jonathanmajors056-dot/noteshub` is the shared source of truth. A separate Windows checkout was created at `C:\Users\moham\Documents\ChatGPT\Noteshub`; the neighboring `NEXTUP` checkout was not changed.
 - Node.js 24.14.0, npm 11.9.0, and Python 3.12.10 were verified in that checkout. `npm ci` completed and `python scripts/prepare_noteshub_deploy.py` prepared 11 PDFs (7 existing links and 4 new subjects).
 - `AGENTS.md`, `HANDOFF.md`, and `scripts/noteshub-sync.ps1` define the repository instructions and fast-forward-only handoff workflow. The script never stages, commits, stashes, resets, rebases, or force-pushes.
-- The saved Codex Cloud Default environment is runnable but currently has no repository attached; attach NotesHub to a Cloud task before treating that environment as ready for this project.
+- A saved Codex Cloud environment named noteshub now mounts the private repository on main, but the environment listing reports runnable false. The setup UI returned HTTP 409 when it attempted to start onboarding; no Cloud dependency install or preparation run has been verified.
 - Preparation has been verified; no deployment or production secrets were configured.

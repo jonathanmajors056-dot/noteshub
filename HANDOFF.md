@@ -37,12 +37,15 @@ Updated: 2026-12-13
 
 ## Codex Cloud
 
-The saved Codex Cloud Default environment is currently runnable, but its saved configuration has no repository attached. A Cloud task must attach/select jonathanmajors056-dot/noteshub and use this repository's instructions before work begins. Do not assume that selecting the Default environment alone provides the repository or a synchronized checkout.
+- Created a saved environment named noteshub for the private repo jonathanmajors056-dot/noteshub, ref main, mount path noteshub. Environment ID: 72cb97bf-82bc-4256-be2b-f7297d9d1fbd~asenvcfg_e0b2f63a2eb88191a999951ec50f5985.
+- The environment listing reports status ready but runnable false. The Default environment remains runnable and has no repository attached.
+- After the user approved the NotesHub-only repo access, the setup UI created the environment but returned Error starting chat (HTTP 409). The Settings page then remained loading. No Cloud shell, dependency install, or Cloud preparation run has been verified.
+- Next: complete the environment onboarding/setup chat in Settings -> Codex Cloud -> Environments, publish the configuration when available, then start a fresh Cloud task for this repo and run npm ci and python scripts/prepare_noteshub_deploy.py.
 
 ## Current task checkpoint
 
 - Completed: private repository access, dedicated Windows clone, lockfile install, and deploy-preparation script.
 - Completed: safely published the initial Windows setup to main and started the handoff sync check from that commit.
 - Completed: end-to-end task branch sync verified. The Windows script published codex/handoff-sync-check, and a fresh clone resumed it at commit 420a3f6479fecd1d4ca8dba980616a3ae5a71a44 with a clean working tree.
-- Next: configure and verify the Codex Cloud repository attachment.
+- Incomplete: the Codex Cloud repository config exists, but it is not runnable and Cloud execution has not been verified.
 - No production deployment or secret configuration was performed.
