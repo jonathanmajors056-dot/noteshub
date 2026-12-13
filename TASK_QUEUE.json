@@ -1,0 +1,9 @@
+{
+  "updated": "2026-12-13",
+  "tasks": [
+    {"id":"release-bindings","priority":1,"executor":"GAMMA/OMEGA","status":"blocked-external-config","acceptance":"production validator passes with reviewed live bindings"},
+    {"id":"academic-review","priority":1,"executor":"BETA/DELTA","status":"pending-human-review","acceptance":"reviewed units meet publication threshold"},
+    {"id":"timetable-artifact","priority":2,"executor":"OMEGA","status":"pending-source","acceptance":"official verifiable timetable uploaded or linked"},
+    {"id":"release-candidate","priority":3,"executor":"EPSILON","status":"queued","dependencies":["release-bindings","academic-review"],"acceptance":"exact commit, artifact hash, full tests and smoke evidence"}
+  ]
+}

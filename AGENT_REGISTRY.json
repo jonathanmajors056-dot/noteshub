@@ -1,0 +1,11 @@
+{
+  "updated": "2026-12-13",
+  "roles": {
+    "OMEGA": {"executor": "Codex", "status": "active"},
+    "EPSILON": {"executor": "repository tests and static checks", "status": "verified"},
+    "GAMMA": {"executor": "Wrangler and deployment inspection", "status": "verified"},
+    "ALPHA": {"executor": "Ollama/OpenCode/Kilo", "status": "unavailable; no local model verified"},
+    "BETA": {"executor": "academic review", "status": "requires qualified human review"},
+    "DELTA": {"executor": "independent reviewer", "status": "pending production gate"}
+  }
+}
