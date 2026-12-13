@@ -1,6 +1,6 @@
 # NotesHub V2 execution state
 
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 ## Completed
 
@@ -61,3 +61,11 @@ Updated: 2026-12-12
 3. Validate the generated bundle in a browser at `/` and exercise My Dashboard, unit completion, recall check, schedule entry, export, and reset.
 4. Complete a manual browser checkout interaction if desired; the server-side QA/Test Mode harness already passes the payment and entitlement contract. Do not promote to production without explicit approval.
 5. Configure a reviewed admin identity and exercise signed-in content draft/feedback flows in QA; keep the AI worker, R2 note storage and production promotion gated on review.
+
+## Multi-machine setup checkpoint
+
+- The private repository `jonathanmajors056-dot/noteshub` is the shared source of truth. A separate Windows checkout was created at `C:\Users\moham\Documents\ChatGPT\Noteshub`; the neighboring `NEXTUP` checkout was not changed.
+- Node.js 24.14.0, npm 11.9.0, and Python 3.12.10 were verified in that checkout. `npm ci` completed and `python scripts/prepare_noteshub_deploy.py` prepared 11 PDFs (7 existing links and 4 new subjects).
+- `AGENTS.md`, `HANDOFF.md`, and `scripts/noteshub-sync.ps1` define the repository instructions and fast-forward-only handoff workflow. The script never stages, commits, stashes, resets, rebases, or force-pushes.
+- The saved Codex Cloud Default environment is runnable but currently has no repository attached; attach NotesHub to a Cloud task before treating that environment as ready for this project.
+- Preparation has been verified; no deployment or production secrets were configured.

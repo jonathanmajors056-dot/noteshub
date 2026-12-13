@@ -1,41 +1,22 @@
-# NextUp / SciLoop deployment handoff
+# NotesHub deployment preparation
 
-The `NEXTUP` workspace is intentionally separate from the existing SciLoop deployment. The original project is linked to Vercel project `sciloop-final`; this workspace has no Vercel link or credentials, so deployment should be performed after selecting the new project name.
+NotesHub is prepared as a Cloudflare Pages bundle by scripts/prepare_noteshub_deploy.py. The generated bundle is written to tmp/noteshub-deploy/ and is ignored by Git.
 
-## Recommended first deployment
+## Local preparation
 
-From this directory:
+Use Node.js 24.14.x, Python 3, and the committed npm lockfile:
 
-```powershell
-npm install -g vercel
-vercel login
-vercel link
-```
+    npm ci
+    python scripts/prepare_noteshub_deploy.py
 
-Choose a new project such as `nextup-sciloop-students`. Do not link this workspace to `sciloop-final` unless the existing public SciLoop deployment is intentionally being replaced.
+This prepares files only. It does not deploy or alter QA or production bindings.
 
-Set the optional live connection variable when a reachable SciLoop deployment is available:
+## Environments and release safety
 
-```powershell
-vercel env add SCILOOP_BASE_URL production
-```
+- wrangler.toml describes the repository's non-production/QA bindings. Review it before any Cloudflare command.
+- wrangler.production.example.toml is a template, not a live production configuration. Do not copy secrets into Git.
+- Keep .env.local, API tokens, service credentials, production configuration, and private keys out of the repository.
+- Do not deploy to or promote production without the user's explicit release instruction.
+- Before any authorized deployment, read EXECUTION_STATE.md, check the selected Cloudflare account and target, and validate the exact generated bundle.
 
-Then publish:
-
-```powershell
-vercel --prod
-```
-
-## Pre-publish checks
-
-```powershell
-npm run lint
-npm run typecheck
-npm run build
-```
-
-## Runtime behavior
-
-- Without `SCILOOP_BASE_URL`, NextUp uses the bundled normalized SciLoop records.
-- With `SCILOOP_BASE_URL`, `/api/sciloop/status` checks the remote SciLoop `/api/system-status` endpoint.
-- The NextUp project should be deployed separately from `sciloop-final` until the source adapter and review storage are production-ready.
+The Codex Cloud environment is a development workspace, not a Cloudflare deployment target. It must have this private repository attached/selected and its own authorized GitHub integration before it can run the preparation workflow.

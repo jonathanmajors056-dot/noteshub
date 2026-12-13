@@ -5,11 +5,12 @@ This repository is the shared working copy for Notes Hub. It includes the Notes 
 ## Start on a new machine
 
 1. Install Node.js `24.14.x` and Python 3.
-2. Clone this repository and run `npm install`.
-3. Read [EXECUTION_STATE.md](EXECUTION_STATE.md) for the current Notes Hub status and recovery steps.
-4. Run `python scripts/prepare_noteshub_deploy.py` to rebuild the Cloudflare Pages bundle under `tmp/noteshub-deploy/`.
+2. Clone this repository and run `npm ci`.
+3. Read [AGENTS.md](AGENTS.md), [EXECUTION_STATE.md](EXECUTION_STATE.md), [HANDOFF.md](HANDOFF.md), and [DEPLOYMENT.md](DEPLOYMENT.md).
+4. Resume from GitHub with `pwsh -File scripts/noteshub-sync.ps1 -Action Resume`.
+5. Run `python scripts/prepare_noteshub_deploy.py` to rebuild the Cloudflare Pages bundle under `tmp/noteshub-deploy/`.
 
-Use the same GitHub repository and branch for Notes Hub work from every machine. Commit and push changes so the next machine can pull them before continuing.
+Use a `codex/<task>` branch for active changes. Commit and publish the handoff before moving to another machine; see [WORKFLOW.md](WORKFLOW.md). The sync script refuses dirty or divergent state instead of overwriting it.
 
 ## Local configuration
 

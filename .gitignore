@@ -4,7 +4,6 @@ node_modules/
 *.tsbuildinfo
 app-legacy/
 components-legacy/
-AGENTS.md
 CLAUDE.md
 
 # Preserved SciLoop reference modules/assets not included in the NextUp deploy candidate.
