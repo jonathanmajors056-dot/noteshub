@@ -42,7 +42,7 @@ Updated: 2026-12-13
 - Published, runnable Cloud environment `noteshub` uses only the private `jonathanmajors056-dot/noteshub` repository on `main`, mounted at `noteshub`. Active environment ID: `72cb97bf-82bc-4256-be2b-f7297d9d1fbd~asenvcfg_56cbe09b05e08191b1394907f624c375`.
 - Cloud configuration pins Node.js 24.14.0 and npm 11.9.0, installs with `npm ci`, and includes Python 3. It allows package manager domains and the one approved asset host `noteshub-theta-dun.vercel.app`; unrestricted internet remains off. No environment secrets or variables are set.
 - Cloud verification fast-forwarded a clean checkout to `cab747a494b0a1278023c1ef68c9152f8bf074a8`, ran `npm ci`, and successfully ran `python3 scripts/prepare_noteshub_deploy.py` (11 PDFs). HTTP checks returned 200 for the NotesHub root and a syllabus PDF. `npm run test:noteshub`, `npm test`, `npm run typecheck`, and `npm run build` passed; the Next.js build generated 25 static pages. The temporary port 8080 preview server was stopped and the Cloud checkout is clean.
-- An older duplicate `noteshub` config with ID `72cb97bf-82bc-4256-be2b-f7297d9d1fbd~asenvcfg_e0b2f63a2eb88191a999951ec50f5985` still reports `runnable:false`; leave it until the replacement stays verified, then retire that duplicate. Default remains unchanged and has no repositories attached.
+- The older failed duplicate was deleted after the replacement passed Cloud verification. Default remains unchanged and has no repositories attached.
 
 ## Current task checkpoint
 
@@ -51,5 +51,5 @@ Updated: 2026-12-13
 - Completed: end-to-end task branch sync verified. The Windows script published codex/handoff-sync-check, and a fresh clone resumed it at commit 420a3f6479fecd1d4ca8dba980616a3ae5a71a44 with a clean working tree.
 - Completed: local Wrangler Pages preview, app tests, typecheck, lint, build, and npm audit (zero vulnerabilities) passed after dependency updates.
 - Completed: the published Codex Cloud environment is runnable and passed sync, dependency installation, preparation, HTTP, test, typecheck, and build verification on commit `cab747a`.
-- Follow up: retire the older non-runnable duplicate Cloud environment after confirmation; it is separate from the verified runnable environment.
+- Completed: retired the older non-runnable duplicate after verifying the replacement; only one runnable NotesHub environment remains.
 - No production deployment or secret configuration was performed.
