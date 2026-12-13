@@ -1,0 +1,2 @@
+# NotesHub mission
+Deliver accessible DBATU revision material with honest provenance and local progress. Prefer a free preview while price, real Test Mode evidence, identity, private content controls, reconciliation or academic review remain unresolved. Never charge real money during testing. Verify QA, recovery and production before declaring live. Keep repository private and credentials out of Git.

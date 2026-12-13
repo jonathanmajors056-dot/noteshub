@@ -1,0 +1,100 @@
+[
+  {
+    "id": "sources",
+    "agent": "Beta",
+    "dependencies": [],
+    "acceptance": "Index local syllabi and label practice",
+    "status": "done",
+    "evidence": "OMEGA_ACADEMIC.md"
+  },
+  {
+    "id": "payment",
+    "agent": "Alpha",
+    "dependencies": [],
+    "acceptance": "Reject checkout by default and test",
+    "status": "done",
+    "evidence": "PAYMENT_RELEASE_REVIEW.md"
+  },
+  {
+    "id": "infra",
+    "agent": "Gamma",
+    "dependencies": [],
+    "acceptance": "Document access and rollback",
+    "status": "done",
+    "evidence": "docs/OMEGA_RELEASE.md"
+  },
+  {
+    "id": "preview",
+    "agent": "Commander",
+    "dependencies": [
+      "sources"
+    ],
+    "acceptance": "Generate isolated free study site",
+    "status": "done",
+    "evidence": "3a2cd2a"
+  },
+  {
+    "id": "review",
+    "agent": "Review",
+    "dependencies": [
+      "sources"
+    ],
+    "acceptance": "Independently check examples and mappings",
+    "status": "done",
+    "evidence": "docs/academic-review.md"
+  },
+  {
+    "id": "browser",
+    "agent": "Delta",
+    "dependencies": [
+      "preview"
+    ],
+    "acceptance": "Pass mobile and desktop tests",
+    "status": "done",
+    "evidence": "8b49283"
+  },
+  {
+    "id": "verify",
+    "agent": "Commander",
+    "dependencies": [
+      "review",
+      "payment",
+      "browser"
+    ],
+    "acceptance": "Pass integrated release checks",
+    "status": "done",
+    "evidence": "EVIDENCE.md"
+  },
+  {
+    "id": "qa",
+    "agent": "Commander",
+    "dependencies": [
+      "infra",
+      "verify"
+    ],
+    "acceptance": "Verify release on QA",
+    "status": "blocked",
+    "evidence": "BLOCKERS.md"
+  },
+  {
+    "id": "live",
+    "agent": "Commander",
+    "dependencies": [
+      "qa"
+    ],
+    "acceptance": "Verify public revision experience and rollback ID",
+    "status": "blocked",
+    "evidence": "LAUNCH_STATUS.md"
+  },
+  {
+    "id": "paid",
+    "agent": "Alpha",
+    "dependencies": [
+      "payment",
+      "qa"
+    ],
+    "acceptance": "Verify authorized pricing, provider sandbox and entitlements",
+    "status": "blocked",
+    "evidence": "PAYMENT_RELEASE_REVIEW.md"
+  }
+]
