@@ -12,6 +12,10 @@ Updated: 2026-12-13
 - `npm run validate:production`: failed as expected with missing live secrets/bindings and non-live configuration.
 - Public production and QA roots: HTTP 200.
 - Unauthenticated dashboard state endpoints: HTTP 401.
+- Production D1 exists and remote read-only schema inspection found payment, entitlement and reconciliation tables.
+- Production KV namespace `PAYMENT_KV_PRODUCTION` and R2 bucket `noteshub-protected-production` exist.
+- Production Pages metadata lists encrypted secrets: `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `RECONCILIATION_JOB_SECRET`, `SUPABASE_PUBLISHABLE_KEY`, and `SUPABASE_URL`.
+- Read-only R2 object check confirmed `DBATU_Engineering_Mechanics_Question_Bank_60.pdf` is absent from the production bucket.
 
 ## Local compute
 

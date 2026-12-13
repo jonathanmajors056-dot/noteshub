@@ -14,7 +14,8 @@ Updated: 2026-12-13
 
 ## Release gates not passed
 
-- Production configuration validation fails because live Supabase/Razorpay secrets and production PAYMENT_KV, PAYMENT_DB, PROTECTED_ASSETS and reconciliation bindings are not configured in this environment.
+- Production D1 (`noteshub-payment-ledger-production`), KV (`PAYMENT_KV_PRODUCTION`) and R2 bucket (`noteshub-protected-production`) now exist. The production D1 schema is populated with payment, entitlement and reconciliation tables, and six encrypted Pages secrets are present.
+- Production configuration validation still fails because runtime mode/catalog/auth variables and bindings are not verified. The protected Engineering Mechanics PDF key is currently absent from the production R2 bucket.
 - `wrangler.toml` is explicitly QA-only; `wrangler.production.example.toml` still contains placeholder production IDs.
 - The automated note rubric reports 50/50 structurally complete units but 0 publication-ready units until qualified factual/mathematical review.
 - No production deployment or live payment transaction was initiated.
