@@ -11,6 +11,7 @@ Updated: 2026-12-13
 - QA deployment history identifies commit `d5f2a01` as the deployed source.
 - Production release commit `263048ec19e6ad3f3abb817ec30c99a642fe9767` deployed successfully as `https://0aad8f54.noteshub-3g0.pages.dev`; the `codex-omega` alias and canonical production URL both return HTTP 200.
 - Live production endpoints report Razorpay Live Mode, INR amount `100` minor units, the configured catalog item, and managed Supabase authentication. Protected unauthenticated APIs return HTTP 401.
+- The authoritative production Pages configuration reports `RAZORPAY_AMOUNT=100` (₹1.00), not ₹99; the configured catalog ID is `item_UBBcvyRnmEkOb0`. The price remains unchanged pending authoritative product-owner confirmation.
 - `npm run test:noteshub`, typecheck and lint passed locally on the current clean `main` checkout.
 - Dashboard and admin unauthenticated API checks return 401 as expected.
 
