@@ -1,4 +1,4 @@
-import { getPaymentProduct, parseOrderInput } from "./_shared.js";
+import { checkoutEnabled, getPaymentProduct, parseOrderInput } from "./_shared.js";
 import { requireAuth } from "../auth/_shared.js";
 
 function json(data, status = 200) {
@@ -10,12 +10,9 @@ function json(data, status = 200) {
 
 export async function onRequestPost(context) {
   const { env, request } = context;
-  if (!env.RAZORPAY_KEY_ID || !env.RAZORPAY_KEY_SECRET) {
-    return json({ error: "Razorpay is not configured" }, 503);
-  }
+  if (!checkoutEnabled(env, request)) return json({ enabled: false, error: "Checkout is disabled" }, 503);
   const product = getPaymentProduct(env);
   if (!product) return json({ error: "Payment catalog is not configured" }, 503);
-  if (!env.PAYMENT_KV || !env.PAYMENT_DB) return json({ error: "Payment ledger is not configured" }, 503);
   const auth = await requireAuth(context);
   if (auth.response) return auth.response;
   const clientIp = request.headers.get("cf-connecting-ip") || request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "anonymous";

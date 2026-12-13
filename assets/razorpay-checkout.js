@@ -108,7 +108,7 @@
     var isQaHost = host === "noteshub-qa.pages.dev" || host.endsWith(".noteshub-qa.pages.dev");
     var explicitTest = new URLSearchParams(window.location.search).get("payment_test") === "1";
     var configuredPayment = await getPaymentConfig();
-    if (!isQaHost && !explicitTest && (!configuredPayment || configuredPayment.mode !== "live")) return;
+    if (!configuredPayment || configuredPayment.mode !== "test" || (!isQaHost && !explicitTest)) return;
     var managed = await getAuthConfig();
 
     var wrap = document.createElement("aside");

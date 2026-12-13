@@ -1,0 +1,81 @@
+// Original practice. The last two fields of numerical rows are independent
+// expected and computed values, displayed at the precision specified below.
+export const examples = {
+  math1: [
+    ["What is the rank of [[1,2],[2,4]]?", "Subtract twice row one from row two. Only one nonzero row survives.", "1"],
+    ["For f = x²y, find ∂f/∂x at (3,2).", "Hold y fixed. The derivative is 2xy. Substitute x = 3 and y = 2.", "#", 12, 2*3*2],
+    ["Minimize x² + y² − 4x over the real plane.", "Complete the square to get (x − 2)² + y² − 4. Both squares vanish at (2,0).", "Minimum # at (2,0)", -4, 2**2 - 4*2],
+    ["Integrate sin⁴x from 0 to π/2.", "Integration by parts gives Iₙ = (n − 1)Iₙ₋₂/n for n ≥ 2 on this interval. Start from I₀ = π/2 and multiply by 1/2 then 3/4.", "3π/16 ≈ #", 0.589, 3*Math.PI/16],
+    ["Integrate xy over 0 ≤ x ≤ 2, 0 ≤ y ≤ 3.", "Separate the rectangular integral. The factors are [x²/2] from 0 to 2 and [y²/2] from 0 to 3.", "#", 9, 2**2/2*3**2/2],
+  ],
+  math2: [
+    ["Evaluate (1 + i)⁴.", "The modulus is √2 and the argument is π/4. Raise the modulus to the fourth power and multiply the angle by four. The sine term vanishes.", "#", -4, (Math.sqrt(2)**4)*Math.cos(Math.PI)],
+    ["Solve y′ + y = 2 with y(0) = 5.", "Multiply by eˣ. Integrating (eˣy)′ = 2eˣ gives y = 2 + Ce⁻ˣ. At zero, 5 = 2 + C.", "y = 2 + #e⁻ˣ", 3, 5-2],
+    ["Solve y″ − 3y′ + 2y = 0.", "Try eʳˣ. Factor r² − 3r + 2 = (r − 1)(r − 2). Distinct roots give two independent solutions.", "y = C₁eˣ + C₂e²ˣ"],
+    ["For f(x) = x on (−π, π), find the first sine coefficient.", "By symmetry b₁ = (2/π)∫₀^π x sin x dx. Integration by parts gives [−x cos x + sin x]₀^π = π.", "#", 2, 2/Math.PI*(-Math.PI*Math.cos(Math.PI)+Math.sin(Math.PI))],
+    ["Find div F at (2,1,3) for F = (x², xy, z).", "Differentiate each component along its matching axis and sum. The result is 2x + x + 1.", "#", 7, 2*2+2+1],
+  ],
+  chem: [
+    ["A 50 mL water sample uses 8 mL of EDTA equivalent to 1 mg CaCO₃ per mL. Find hardness.", "The titrant accounts for 8 mg CaCO₃ equivalent. Divide by the sample volume in litres, 0.050 L.", "# mg/L as CaCO₃", 160, 8/0.05],
+    ["A calorimeter with total heat capacity 10 kJ/K warms by 3 K when 1.5 g fuel burns. Find energy released per gram, ignoring corrections.", "Multiply heat capacity by temperature rise to get 30 kJ. Divide by the mass burned.", "# kJ/g", 20, 10*3/1.5],
+    ["A conductivity cell has constant 1.2 cm⁻¹ and resistance 600 Ω. Find conductivity.", "Conductance is reciprocal resistance. Multiply it by the cell constant, then convert S to mS.", "# mS/cm", 2, 1.2/600*1000],
+    ["A solute has molar absorptivity 200 L mol⁻¹ cm⁻¹ at the measurement wavelength. Find absorbance at 0.002 mol/L in a 1 cm cell.", "Use the Beer–Lambert law A = εlc. The units cancel when concentration and path length match the stated units.", "# (dimensionless)", 0.4, 200*1*0.002],
+    ["Why add a small amount of gypsum when grinding Portland cement clinker?", "Rapid hydration of tricalcium aluminate can cause flash setting. Sulfate from gypsum helps form ettringite and moderates this initial reaction.", "To control the setting time and preserve workability."],
+  ],
+  cprog: [
+    ["Which step typically catches a missing semicolon after a C assignment?", "The compiler parses the source and reports a syntax diagnostic before successful translation.", "Compilation."],
+    ["In C, what is 7 / 2 + 1 when all operands are int?", "Division comes first. Integer division truncates the quotient 3.5 toward zero, then the addition runs.", "#", 4, Math.trunc(7/2)+1],
+    ["Trace int s=0; for(int i=1;i<=4;i++) s+=i; What is s?", "The loop includes both endpoints. The successive sums are 1, 3, 6 and 10.", "#", 10, [1,2,3,4].reduce((a,b)=>a+b,0)],
+    ["Given int a[]={3,7,9}; what does *(a+1) read?", "In this expression a becomes a pointer to element zero. Adding one advances by one int, then * reads the second element.", "#", 7, [3,7,9][1]],
+    ["A C program calls fopen for reading. What must precede the first read?", "Opening a missing or unreadable file can fail. Test the returned stream pointer and handle failure before calling a read function.", "Check for NULL. Read only on success, then close the stream."],
+  ],
+  physics: [
+    ["Estimate reverberation time for a diffuse room of volume 300 m³ and equivalent absorption area 60 m².", "Use Sabine’s SI approximation T₆₀ = 0.161 V/A. Divide volume by absorption area, then multiply by 0.161.", "# s", 0.805, 0.161*300/60],
+    ["In reflected Newton’s rings with an air film at normal incidence, find the radius of the fourth dark ring after the centre. R = 1 m and λ = 625 nm.", "Use r² = mλR with m = 4. Convert wavelength to metres, take the square root, then convert to mm.", "≈ # mm", 1.581, Math.sqrt(4*625e-9)*1000],
+    ["Find the de Broglie wavelength for momentum 3.313 × 10⁻²⁴ kg m/s. Use h ≈ 6.626 × 10⁻³⁴ J s.", "Divide h by momentum. The result in metres is 2 × 10⁻¹⁰. Multiply by 10⁹ to express it in nm.", "# nm", 0.2, 6.626e-34/3.313e-24*1e9],
+    ["How many atoms belong to a conventional monatomic FCC cell?", "Eight shared corners contribute one eighth each. Six shared face centres contribute one half each.", "# atoms", 4, 8/8+6/2],
+    ["Which magnetic core is preferable to reduce hysteresis loss, a wide or narrow loop of smaller area?", "The enclosed B–H loop area measures energy dissipated per volume per cycle. Compare materials under the same operating cycle.", "Choose the smaller-area loop."],
+  ],
+  graphics: [
+    ["At scale 1:50, how long is the drawing of a 3 m edge?", "Convert 3 m to 3000 mm before applying the scale factor 1/50.", "# mm", 60, 3000/50],
+    ["A 100 mm line is inclined 60° to the horizontal plane. Find its top-view length.", "The projected length is the component parallel to the plane, so multiply true length by cos 60°.", "# mm", 50, 100*Math.cos(Math.PI/3)],
+    ["A circular plate is parallel to the vertical plane. Which principal view gives true shape?", "An orthographic projection preserves true shape on a parallel plane. The view on the vertical plane is the front view.", "A circle in front view."],
+    ["Develop the lateral surface of a right cylinder of diameter 40 mm and height 70 mm.", "Cut along one generator and unroll. The width equals the base circumference πD and the height is unchanged.", "Rectangle ≈ # mm × 70 mm", 125.664, 40*Math.PI],
+    ["What angle separates adjacent positive isometric axes on paper?", "The three projected positive axes are equally spaced around one full turn. Divide 360° by three.", "#°", 120, 360/3],
+  ],
+  bee: [
+    ["Two resistors of 6 Ω and 3 Ω are in parallel across 12 V. Find total current.", "Both branches have 12 V. Divide by each resistance and sum the branch currents by Kirchhoff’s current law.", "# A", 6, 12/6+12/3],
+    ["A DC motor has armature voltage 220 V, current 10 A and armature resistance 0.5 Ω. Ignore brush drop. Find back emf.", "Subtract the armature resistance drop from the applied voltage. The drop is 10 × 0.5 V.", "# V", 215, 220-10*0.5],
+    ["What ripple frequency follows full-wave rectification of a 50 Hz sine wave?", "Both half cycles contribute a pulse. The output pattern repeats twice per input cycle.", "# Hz", 100, 2*50],
+    ["An active-mode transistor has common-emitter DC current gain 80 and base current 50 μA. Estimate collector current.", "Multiply base current by β and divide the result in μA by 1000 to get mA.", "# mA", 4, 80*50/1000],
+    ["A constant 750 W load operates for 4 h. What energy does the meter record?", "Convert watts to kilowatts before multiplying by the number of hours.", "# kWh", 3, 750/1000*4],
+  ],
+  emechanics: [
+    ["A particle experiences 3 N east and 4 N north. Find the resultant magnitude.", "The two components are perpendicular. Square them, add, and take the square root.", "# N", 5, Math.hypot(3,4)],
+    ["Find the x-coordinate of the centroid of two non-overlapping areas of 2 and 3 m² with centroids at x = 1 and 4 m.", "Sum first moments about the y-axis and divide by total area. The numerator is 2 × 1 + 3 × 4 m³.", "# m", 2.8, (2+3*4)/5],
+    ["A simply supported 6 m beam carries a downward 12 kN load 2 m from the left. Ignore self-weight. Find the right reaction.", "Take moments about the left support. The right reaction times 6 m balances 12 kN times 2 m.", "# kN upward", 4, 12*2/6],
+    ["A particle starts at 2 m/s and accelerates along its velocity at 3 m/s² for 4 s. Find displacement.", "For constant acceleration, add ut and at²/2. Here the two terms are 8 m and 24 m.", "# m", 32, 2*4+3*4**2/2],
+    ["How much net work speeds a 2 kg particle from 3 to 5 m/s?", "Net work equals change in kinetic energy. Multiply half the mass by the difference of squared speeds.", "# J", 16, 2/2*(5**2-3**2)],
+  ],
+  communication: [
+    ["A student says ‘send it soon’ and a teammate misses the deadline. Repair the message.", "The object and deadline are ambiguous. Name the file, channel and time, then request confirmation.", "Email the lab report by 3 pm today and confirm receipt."],
+    ["How can you disagree constructively in a group discussion about a design?", "Acknowledge a benefit first. State one specific concern and invite a comparison based on evidence.", "This design saves space. Could we compare its cost with the current design?"],
+    ["How do the initial sounds of ‘pin’ and ‘bin’ contrast?", "Both /p/ and /b/ are bilabial stops. Their phonemic contrast in English involves voicing.", "/p/ is voiceless and /b/ is voiced."],
+    ["Choose ‘a’ or ‘an’ before ‘university’ and explain.", "Choose by the initial sound. University starts with the consonant sound /j/, like the start of ‘yes’.","A university."],
+    ["Write an email subject requesting a review of a project draft by Friday.", "A useful subject states the action, the document and the deadline. Avoid vague words such as ‘urgent’.", "Please review the project draft by Friday"],
+  ],
+  bcme: [
+    ["Why might a designer use steel reinforcement near the bottom of a simply supported concrete beam under gravity loading at midspan?", "Sagging at midspan puts the lower fibres in tension. Plain concrete is relatively weak in tension.", "The steel carries tensile force where the beam tends to crack."],
+    ["Distinguish a lintel from a foundation by following the load path.", "A lintel spans an opening and passes loads to the sides. The supporting structure ultimately transfers loads to the ground.", "The lintel bridges an opening. The foundation transfers structural loads to soil or rock."],
+    ["A benchmark is at 100 m. A backsight is 1.25 m and a foresight is 2.10 m from one setup. Find the new reduced level.", "Add the backsight to the benchmark elevation to get instrument height. Subtract the foresight.", "# m", 99.15, 100+1.25-2.10],
+    ["A closed system absorbs 500 J of heat and does 180 J of work. Neglect kinetic and potential energy changes. Find ΔU.", "Take heat into the system and work by the system as positive. Apply the first law ΔU = Q − W.", "# J", 320, 500-180],
+    ["For a material with yield strength 240 MPa, find allowable stress using a factor of safety of 3 against yielding.", "Use allowable stress = yield strength divided by factor of safety for this simple static design criterion.", "# MPa", 80, 240/3],
+  ],
+  eeeenv: [
+    ["Classify algae, grazing fish and dissolved oxygen as biotic or abiotic in a pond.", "Biotic components are organisms. A dissolved chemical can support organisms without being alive.", "Algae and fish are biotic. Dissolved oxygen is abiotic."],
+    ["Estimate hydroelectric output for flow 2 m³/s, net head 10 m and overall efficiency 0.8. Use ρ = 1000 kg/m³ and g = 9.81 m/s².", "Multiply ρgQH by efficiency. Convert watts to kilowatts by dividing by 1000.", "# kW", 156.96, 1000*9.81*2*10*0.8/1000],
+    ["A solar array delivers an average of 1.5 kW during 4 hours. How much energy is supplied in that interval?", "Multiply average power by duration. No additional efficiency factor is needed because the output power is given.", "# kWh", 6, 1.5*4],
+    ["How can burning sulfur-containing fuel contribute to acidic deposition?", "Combustion releases sulfur dioxide. Atmospheric oxidation and reactions with water can form sulfuric acid, which can reach the ground in precipitation.", "Sulfur dioxide is a precursor of sulfuric acid in acid rain."],
+    ["A treatment step lowers suspended solids from 200 to 30 mg/L at equal inlet and outlet flow. Calculate removal efficiency.", "Subtract outlet concentration from inlet concentration, divide by inlet concentration, and multiply by 100.", "#%", 85, (200-30)/200*100],
+  ],
+};

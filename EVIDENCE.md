@@ -1,28 +1,9 @@
-# NotesHub evidence checkpoint
+# Evidence
+2026-12-13 UTC. Fetched private origin/main eedeb05, clean baseline. GitHub API confirmed private repository. Linux cloud workspace lacks Windows Phone Link and the named Windows profiles. Native specialists use separate worktrees. Shared downloads and library directories empty.
 
-Updated: 2026-12-13
-
-## Commands and results
-
-- `npx wrangler whoami`: authenticated OAuth session; account `46c3d0d3f7a79a4ebcdee0d0447547e6`.
-- `npx wrangler pages project list`: projects `noteshub` and `noteshub-qa` present.
-- `npm run test:noteshub`: passed; 10 subjects, 50 units, 247 topic checkpoints, 16 PYQ sets, 50 note units.
-- `npm run typecheck`: passed.
-- `npm run lint -- --quiet`: passed.
-- `npm run validate:production`: failed as expected with missing live secrets/bindings and non-live configuration.
-- Public production and QA roots: HTTP 200.
-- Unauthenticated dashboard state endpoints: HTTP 401.
-- Production D1 exists and remote read-only schema inspection found payment, entitlement and reconciliation tables.
-- Production KV namespace `PAYMENT_KV_PRODUCTION` and R2 bucket `noteshub-protected-production` exist.
-- Production Pages metadata lists encrypted secrets: `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `RECONCILIATION_JOB_SECRET`, `SUPABASE_PUBLISHABLE_KEY`, and `SUPABASE_URL`.
-- The repository generator created `output/pdf/DBATU_Engineering_Mechanics_Question_Bank_60.pdf` (51,934 bytes); remote R2 upload and remote read-back for the exact protected key both succeeded.
-- Production deployment from commit `263048ec19e6ad3f3abb817ec30c99a642fe9767` succeeded; deployment URL `https://0aad8f54.noteshub-3g0.pages.dev`, alias `https://codex-omega.noteshub-3g0.pages.dev`.
-- Post-deployment smoke: root 200, live Razorpay config 200, managed Supabase auth config 200, unauthenticated dashboard state 401, unauthenticated protected content 401.
-
-## Local compute
-
-- Ollama `0.40.19` is installed, but `/api/tags` exceeded a 5-second request timeout and `ollama ps` reported no running model.
-- NVIDIA GeForce RTX 3050 Laptop GPU, 6 GiB VRAM, driver 610.91; approximately 444 MiB was in use during inspection.
-- System RAM: approximately 15.7 GiB.
-
-No model was downloaded and no paid inference or live payment was initiated.
+- Alpha gate and price investigation in PAYMENT_RELEASE_REVIEW.md. Simulated cases only. The tracked ₹1 test amount does not establish the authorized live price. No authenticated provider transaction.
+- Beta source index and correction record in OMEGA_ACADEMIC.md. Independent AI review in docs/academic-review.md. No human review or authenticated historical paper. No verified timetable.
+- Gamma confirmed local Functions compilation and repeatable SQLite migrations. Cloud proxy returned CONNECT 403 for both public hosts and Cloudflare API. GitHub integration denied deployment and Actions secret metadata. Latest baseline check runs and commit statuses were empty. Remote deployment IDs and automation remain unknown.
+- Local Wrangler used placeholder Request.cf metadata because the remote lookup failed. Dashboard, admin and protected content returned 401. Config and order returned 503 with checkout disabled. This does not validate deployed bindings.
+- Delta verified 1366×768 and touch 360×800 Chromium, subject selection, all 55 sections, search, progress persistence and isolation, file identity, and storage and download failures. No physical Android testing.
+- Integrated dfb2fd9 passed bash scripts/verify-free.sh with exit 0. npm ci installed 615 packages. Both preparations passed. Index validation counted 39 numerical checks. NotesHub, learning, student tools, 14 checkout gate tests, simulated Razorpay logic, local Pages, lint, typecheck, production build (25 pages), static exclusions and both browser profiles passed. The initial HTTP readiness probe retried while the server started. The script completed with no tracked changes. No GitHub Actions run or remote QA validation is claimed.

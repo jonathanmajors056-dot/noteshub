@@ -76,7 +76,7 @@ shutil.copy2(css, out / "assets/index-xJLjNCYh.css")
 for asset_path in sorted(set(re.findall(r'url\((/assets/[^)]+)\)', css.read_text(encoding="utf-8")))):
     asset_name = asset_path.rsplit("/", 1)[-1]
     urllib.request.urlretrieve("https://noteshub-theta-dun.vercel.app" + asset_path, out / "assets" / asset_name)
-html = f'<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>NotesHub</title><link rel="stylesheet" crossorigin href="/assets/index-xJLjNCYh.css"><link rel="stylesheet" href="/assets/noteshub-v2.css"><link rel="stylesheet" href="/assets/noteshub-admin.css"></head><body><div id="root"></div><script type="module" crossorigin src="/assets/index-BoNFv_lu.js"></script><script defer src="/assets/noteshub-v2.js?v={dashboard_version}"></script><script defer src="/assets/noteshub-admin.js"></script><script defer src="/assets/razorpay-checkout.js?v=5"></script></body></html>'
+html = f'<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>NotesHub</title><link rel="stylesheet" crossorigin href="/assets/index-xJLjNCYh.css"><link rel="stylesheet" href="/assets/noteshub-v2.css"><link rel="stylesheet" href="/assets/noteshub-admin.css"></head><body><div id="root"></div><script type="module" crossorigin src="/assets/index-BoNFv_lu.js"></script><script defer src="/assets/noteshub-v2.js?v={dashboard_version}"></script><script defer src="/assets/noteshub-admin.js"></script><script defer src="/assets/razorpay-checkout.js?v=6"></script></body></html>'
 (out / "index.html").write_text(html, encoding="utf-8")
 (out / "_headers").write_text(
     "/*\n"

@@ -1,0 +1,10 @@
+# Academic source ledger
+
+As of 2026-12-13 the free practice index covers 11 first-year subjects, including Mathematics I, with 55 worked examples and 269 topic checkpoints. The existing dashboard subset excluding Mathematics I remains 10 subjects, 50 units and 247 checkpoints. These are counts of catalog entries, not official examination weightings.
+
+Run `node scripts/omega-index.mjs` to validate all subject mappings, PDF headers, example counts, 39 numerical evaluations rounded to three decimal places where necessary, practice sets and generated output. After an approved source update use `node scripts/omega-index.mjs --write` and review the diff. Search `data/omega-index.json` by course code, title, topic or question. Each subject records a local extract and master PDF page positions (PDF viewer numbering). BCME has three civil modules followed by two mechanical units.
+
+- The [DBATU affiliated-college syllabus](https://dbatu.ac.in/first-year-common-to-all-b-tech/) is indexed from `data/dbatu-subject-pdfs.json`, effective AY 2024–25. Unit headings were compared with local PDF text. Topic labels are revision aids.
+- Original practice in `scripts/omega-examples.mjs` received a second AI review. The computing introduction example was revised to focus on compilation after review. No human academic approval or sign-off on the separate QA note packs is implied.
+- The 18 existing sets contain 40 practice prompts. The generator clarifies pointer semantics in C, requires invertibility when asking for an inverse, and replaces a complex transformation prompt with a syllabus-aligned roots problem. No authenticated past papers have been established. The shared folder is a lead only. Before tagging a paper as historical, record its university, scheme, session, subject code, source document, page, question number and reuse rights.
+- No local timetable was found. Access to the official university site returned proxy HTTP 403, including the permission retry. The index leaves exam dates unset. Sequence practice by student need until an official timetable confirms the programme, semester, session and applicable revisions.

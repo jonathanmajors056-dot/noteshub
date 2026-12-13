@@ -1,0 +1,1103 @@
+{
+  "syllabusUrl": "https://dbatu.ac.in/first-year-common-to-all-b-tech/",
+  "masterPdfUrl": "https://dbatu.ac.in/wp-content/uploads/2024/09/First-Year-B.Tech-syllabus-common-to-all-Branches_for-Affiliated-Institutes_as-per-NEP_w.e.f._2024-25.pdf",
+  "academicYear": "2024-25",
+  "scope": "Affiliated colleges",
+  "pyqFolderUrl": "https://drive.google.com/drive/folders/1iELomFXDjzvC90V-uDDjpljxdUhbh2MT",
+  "examDate": null,
+  "provenance": "Original AI practice, no human approval. Shared folder contents and exam dates unverified. Pages refer to the master PDF file.",
+  "subjects": [
+    {
+      "id": "math1",
+      "code": "24AF1000BS101",
+      "title": "Engineering Mathematics-I",
+      "pdfUrl": "/pdf/syllabus/M1_Engineering_Mathematics-I.pdf",
+      "pages": "15-16",
+      "units": [
+        {
+          "title": "Linear Algebra — Matrices",
+          "topics": [
+            "Gauss–Jordan inverse",
+            "Rank & normal form",
+            "Consistency of linear systems",
+            "Eigenvalues & eigenvectors",
+            "Cayley–Hamilton theorem"
+          ],
+          "example": {
+            "question": "What is the rank of [[1,2],[2,4]]?",
+            "solution": "Subtract twice row one from row two. Only one nonzero row survives.",
+            "answer": "1"
+          }
+        },
+        {
+          "title": "Partial Differentiation",
+          "topics": [
+            "First & higher-order derivatives",
+            "Euler's theorem for homogeneous functions",
+            "Total derivatives",
+            "Change of variables"
+          ],
+          "example": {
+            "question": "For f = x²y, find ∂f/∂x at (3,2).",
+            "solution": "Hold y fixed. The derivative is 2xy. Substitute x = 3 and y = 2.",
+            "answer": "12"
+          }
+        },
+        {
+          "title": "Applications of Partial Differentiation",
+          "topics": [
+            "Jacobians & their properties",
+            "Taylor's and Maclaurin's theorems",
+            "Maxima & minima of two variables",
+            "Lagrange multipliers"
+          ],
+          "example": {
+            "question": "Minimize x² + y² − 4x over the real plane.",
+            "solution": "Complete the square to get (x − 2)² + y² − 4. Both squares vanish at (2,0).",
+            "answer": "Minimum -4 at (2,0)"
+          }
+        },
+        {
+          "title": "Reduction Formulae & Curve Tracing",
+          "topics": [
+            "Reduction formulae for standard integrals",
+            "Tracing Cartesian curves",
+            "Tracing parametric curves",
+            "Tracing polar curves"
+          ],
+          "example": {
+            "question": "Integrate sin⁴x from 0 to π/2.",
+            "solution": "Integration by parts gives Iₙ = (n − 1)Iₙ₋₂/n for n ≥ 2 on this interval. Start from I₀ = π/2 and multiply by 1/2 then 3/4.",
+            "answer": "3π/16 ≈ 0.589"
+          }
+        },
+        {
+          "title": "Multiple Integrals",
+          "topics": [
+            "Double integrals in Cartesian form",
+            "Double integrals in polar form",
+            "Changing the order of integration",
+            "Triple integrals",
+            "Area, volume & surface area"
+          ],
+          "example": {
+            "question": "Integrate xy over 0 ≤ x ≤ 2, 0 ≤ y ≤ 3.",
+            "solution": "Separate the rectangular integral. The factors are [x²/2] from 0 to 2 and [y²/2] from 0 to 3.",
+            "answer": "9"
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "noteshub-source/index.js",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Test a system of three equations for consistency using rank, then solve it if consistent.",
+            "Verify Euler’s theorem for a given homogeneous function of two variables."
+          ]
+        },
+        {
+          "label": "Practice set 2 · no verified paper",
+          "questions": [
+            "Verify the Cayley–Hamilton theorem for a nonsingular 3×3 matrix A and use it to find A⁻¹.",
+            "Evaluate a double integral by changing the order of integration."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "code": "24AF1CHEBS102",
+      "title": "Engineering Chemistry",
+      "pdfUrl": "/pdf/syllabus/EC_Engineering_Chemistry.pdf",
+      "pages": "17-18",
+      "units": [
+        {
+          "title": "Water Treatment",
+          "topics": [
+            "Hard & soft water",
+            "EDTA hardness determination",
+            "Ion exchange & lime–soda softening",
+            "Reverse osmosis",
+            "Dissolved oxygen & Winkler method"
+          ],
+          "example": {
+            "question": "A 50 mL water sample uses 8 mL of EDTA equivalent to 1 mg CaCO₃ per mL. Find hardness.",
+            "solution": "The titrant accounts for 8 mg CaCO₃ equivalent. Divide by the sample volume in litres, 0.050 L.",
+            "answer": "160 mg/L as CaCO₃"
+          }
+        },
+        {
+          "title": "Fuels & Lubricants",
+          "topics": [
+            "Classification of fuels",
+            "Bomb & Boy’s calorimeters",
+            "Proximate & ultimate coal analysis",
+            "Petroleum refining",
+            "Lubricant properties"
+          ],
+          "example": {
+            "question": "A calorimeter with total heat capacity 10 kJ/K warms by 3 K when 1.5 g fuel burns. Find energy released per gram, ignoring corrections.",
+            "solution": "Multiply heat capacity by temperature rise to get 30 kJ. Divide by the mass burned.",
+            "answer": "20 kJ/g"
+          }
+        },
+        {
+          "title": "Electrochemistry",
+          "topics": [
+            "Electrical conductance",
+            "Wheatstone bridge measurement",
+            "Conductometric titrations",
+            "Glass electrode & pH",
+            "Fuel cells & lithium-ion batteries"
+          ],
+          "example": {
+            "question": "A conductivity cell has constant 1.2 cm⁻¹ and resistance 600 Ω. Find conductivity.",
+            "solution": "Conductance is reciprocal resistance. Multiply it by the cell constant, then convert S to mS.",
+            "answer": "2 mS/cm"
+          }
+        },
+        {
+          "title": "Instrumental Methods of Analysis",
+          "topics": [
+            "UV–Visible spectroscopy",
+            "Lambert–Beer law",
+            "Flame photometry",
+            "Thin layer chromatography",
+            "IR spectroscopy"
+          ],
+          "example": {
+            "question": "A solute has molar absorptivity 200 L mol⁻¹ cm⁻¹ at the measurement wavelength. Find absorbance at 0.002 mol/L in a 1 cm cell.",
+            "solution": "Use the Beer–Lambert law A = εlc. The units cancel when concentration and path length match the stated units.",
+            "answer": "0.4 (dimensionless)"
+          }
+        },
+        {
+          "title": "Engineering Materials",
+          "topics": [
+            "Portland cement",
+            "Gypsum & plaster of Paris",
+            "Addition & condensation polymerization",
+            "Thermoplastics vs thermosets",
+            "Rubbers & elastomers"
+          ],
+          "example": {
+            "question": "Why add a small amount of gypsum when grinding Portland cement clinker?",
+            "solution": "Rapid hydration of tricalcium aluminate can cause flash setting. Sulfate from gypsum helps form ettringite and moderates this initial reaction.",
+            "answer": "To control the setting time and preserve workability."
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "noteshub-source/index.js",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Calculate the hardness of a water sample by the EDTA method and suggest a softening process.",
+            "Explain the working of a glass electrode for pH measurement."
+          ]
+        },
+        {
+          "label": "Practice set 2 · no verified paper",
+          "questions": [
+            "Determine the calorific value of a fuel using a bomb calorimeter.",
+            "Compare thermoplastic and thermosetting resins with suitable examples."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cprog",
+      "code": "24AF1000ES106",
+      "title": "Programming for Problem Solving",
+      "pdfUrl": "/pdf/syllabus/CPC_Programming_for_Problem_Solving.pdf",
+      "pages": "23-24",
+      "units": [
+        {
+          "title": "Fundamentals of Computing",
+          "topics": [
+            "Generations & classification of computers",
+            "CPU, memory & I/O devices",
+            "System and application software",
+            "Flowcharts & algorithms",
+            "Compiling, debugging & testing"
+          ],
+          "example": {
+            "question": "Which step typically catches a missing semicolon after a C assignment?",
+            "solution": "The compiler parses the source and reports a syntax diagnostic before successful translation.",
+            "answer": "Compilation."
+          }
+        },
+        {
+          "title": "Types, Operators & Expressions",
+          "topics": [
+            "C tokens & data types",
+            "Arithmetic & relational operators",
+            "Logical, bitwise & assignment operators",
+            "Increment & decrement",
+            "Precedence & type conversion"
+          ],
+          "example": {
+            "question": "In C, what is 7 / 2 + 1 when all operands are int?",
+            "solution": "Division comes first. Integer division truncates the quotient 3.5 toward zero, then the addition runs.",
+            "answer": "4"
+          }
+        },
+        {
+          "title": "Control Flow & Functions",
+          "topics": [
+            "if-else & switch-case",
+            "while, for & do-while",
+            "break, continue & goto",
+            "User-defined & library functions",
+            "Scope rules & external variables"
+          ],
+          "example": {
+            "question": "Trace int s=0; for(int i=1;i<=4;i++) s+=i; What is s?",
+            "solution": "The loop includes both endpoints. The successive sums are 1, 3, 6 and 10.",
+            "answer": "10"
+          }
+        },
+        {
+          "title": "Arrays & Pointers",
+          "topics": [
+            "One & two-dimensional arrays",
+            "Character arrays & strings",
+            "Pointer declaration & use",
+            "Pointers to arrays and data types"
+          ],
+          "example": {
+            "question": "Given int a[]={3,7,9}; what does *(a+1) read?",
+            "solution": "In this expression a becomes a pointer to element zero. Adding one advances by one int, then * reads the second element.",
+            "answer": "7"
+          }
+        },
+        {
+          "title": "Structures & File Management",
+          "topics": [
+            "Structure declaration & access",
+            "Arrays of structures",
+            "Pointers in structures",
+            "Opening, closing & reading files",
+            "Writing records to a file"
+          ],
+          "example": {
+            "question": "A C program calls fopen for reading. What must precede the first read?",
+            "solution": "Opening a missing or unreadable file can fail. Test the returned stream pointer and handle failure before calling a read function.",
+            "answer": "Check for NULL. Read only on success, then close the stream."
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "noteshub-source/index.js",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Write a C program to reverse a string without using library functions.",
+            "C passes arguments by value. Explain how passing pointer values allows a swap function to modify the caller’s variables."
+          ]
+        },
+        {
+          "label": "Practice set 2 · no verified paper",
+          "questions": [
+            "Write a program to count words, lines and characters in a text file.",
+            "Trace the output of a nested-loop program and justify each iteration."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math2",
+      "code": "24AF1000BS201",
+      "title": "Engineering Mathematics-II",
+      "pdfUrl": "/pdf/syllabus/M2_Engineering_Mathematics-II.pdf",
+      "pages": "33-34",
+      "units": [
+        {
+          "title": "Complex Numbers",
+          "topics": [
+            "Geometrical representation",
+            "De Moivre’s theorem",
+            "Roots of complex numbers",
+            "Circular & hyperbolic functions",
+            "Logarithm of a complex quantity"
+          ],
+          "example": {
+            "question": "Evaluate (1 + i)⁴.",
+            "solution": "The modulus is √2 and the argument is π/4. Raise the modulus to the fourth power and multiply the angle by four. The sine term vanishes.",
+            "answer": "-4"
+          }
+        },
+        {
+          "title": "First-Order Differential Equations",
+          "topics": [
+            "Linear equations",
+            "Bernoulli’s equation",
+            "Exact & reducible-to-exact equations",
+            "Orthogonal trajectories",
+            "Mechanical & electrical applications"
+          ],
+          "example": {
+            "question": "Solve y′ + y = 2 with y(0) = 5.",
+            "solution": "Multiply by eˣ. Integrating (eˣy)′ = 2eˣ gives y = 2 + Ce⁻ˣ. At zero, 5 = 2 + C.",
+            "answer": "y = 2 + 3e⁻ˣ"
+          }
+        },
+        {
+          "title": "Linear Differential Equations",
+          "topics": [
+            "Complementary function & particular integral",
+            "Rules for finding the PI",
+            "Method of variation of parameters",
+            "Cauchy’s homogeneous equation",
+            "Legendre’s linear equation"
+          ],
+          "example": {
+            "question": "Solve y″ − 3y′ + 2y = 0.",
+            "solution": "Try eʳˣ. Factor r² − 3r + 2 = (r − 1)(r − 2). Distinct roots give two independent solutions.",
+            "answer": "y = C₁eˣ + C₂e²ˣ"
+          }
+        },
+        {
+          "title": "Fourier Series",
+          "topics": [
+            "Euler’s formulae",
+            "Dirichlet’s conditions",
+            "Functions with discontinuities",
+            "Even & odd expansions",
+            "Half-range series"
+          ],
+          "example": {
+            "question": "For f(x) = x on (−π, π), find the first sine coefficient.",
+            "solution": "By symmetry b₁ = (2/π)∫₀^π x sin x dx. Integration by parts gives [−x cos x + sin x]₀^π = π.",
+            "answer": "2"
+          }
+        },
+        {
+          "title": "Vector Calculus",
+          "topics": [
+            "Gradient, divergence & curl",
+            "Solenoidal & irrotational fields",
+            "Green’s lemma",
+            "Gauss divergence theorem",
+            "Stokes theorem"
+          ],
+          "example": {
+            "question": "Find div F at (2,1,3) for F = (x², xy, z).",
+            "solution": "Differentiate each component along its matching axis and sum. The result is 2x + x + 1.",
+            "answer": "7"
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "noteshub-source/index.js",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Solve a linear differential equation with constant coefficients to find its CF and PI.",
+            "Obtain the Fourier series of a given periodic function over one period."
+          ]
+        },
+        {
+          "label": "Practice set 2 · no verified paper",
+          "questions": [
+            "Verify Green's theorem for a given line integral over a rectangle.",
+            "Use De Moivre’s theorem to find all three cube roots of unity and plot them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "code": "24AF2PHYBS202",
+      "title": "Engineering Physics",
+      "pdfUrl": "/pdf/syllabus/EP_Engineering_Physics.pdf",
+      "pages": "35-36",
+      "units": [
+        {
+          "title": "Acoustics, Ultrasonics & Dielectrics",
+          "topics": [
+            "Reflection of sound & absorption coefficient",
+            "Sabine’s formula",
+            "Magnetostriction & piezoelectric production",
+            "Polar & non-polar dielectrics",
+            "Types of dielectric polarization"
+          ],
+          "example": {
+            "question": "Estimate reverberation time for a diffuse room of volume 300 m³ and equivalent absorption area 60 m².",
+            "solution": "Use Sabine’s SI approximation T₆₀ = 0.161 V/A. Divide volume by absorption area, then multiply by 0.161.",
+            "answer": "0.805 s"
+          }
+        },
+        {
+          "title": "Engineering Optics",
+          "topics": [
+            "Interference in thin films",
+            "Wedge-shaped film & Newton’s rings",
+            "Polarization & optical activity",
+            "He–Ne and semiconductor lasers",
+            "Numerical aperture of optical fibre"
+          ],
+          "example": {
+            "question": "In reflected Newton’s rings with an air film at normal incidence, find the radius of the fourth dark ring after the centre. R = 1 m and λ = 625 nm.",
+            "solution": "Use r² = mλR with m = 4. Convert wavelength to metres, take the square root, then convert to mm.",
+            "answer": "≈ 1.581 mm"
+          }
+        },
+        {
+          "title": "Quantum Mechanics",
+          "topics": [
+            "de Broglie hypothesis",
+            "Wave function & its significance",
+            "Heisenberg uncertainty principle",
+            "Time-dependent & time-independent Schrödinger equations",
+            "Qubits & quantum computing"
+          ],
+          "example": {
+            "question": "Find the de Broglie wavelength for momentum 3.313 × 10⁻²⁴ kg m/s. Use h ≈ 6.626 × 10⁻³⁴ J s.",
+            "solution": "Divide h by momentum. The result in metres is 2 × 10⁻¹⁰. Multiply by 10⁹ to express it in nm.",
+            "answer": "0.2 nm"
+          }
+        },
+        {
+          "title": "Crystal Structure & Nuclear Physics",
+          "topics": [
+            "Lattice, basis & unit cell",
+            "Cubic packing fraction",
+            "Miller indices",
+            "Mass defect & Q value",
+            "GM counter"
+          ],
+          "example": {
+            "question": "How many atoms belong to a conventional monatomic FCC cell?",
+            "solution": "Eight shared corners contribute one eighth each. Six shared face centres contribute one half each.",
+            "answer": "4 atoms"
+          }
+        },
+        {
+          "title": "Physics of Advanced Materials",
+          "topics": [
+            "Magnetic materials & hysteresis",
+            "Semiconductor conductivity & Hall effect",
+            "Superconductors & Meissner effect",
+            "Top-down & bottom-up nanomaterials",
+            "XRD, FESEM, VSM & CNT"
+          ],
+          "example": {
+            "question": "Which magnetic core is preferable to reduce hysteresis loss, a wide or narrow loop of smaller area?",
+            "solution": "The enclosed B–H loop area measures energy dissipated per volume per cycle. Compare materials under the same operating cycle.",
+            "answer": "Choose the smaller-area loop."
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "noteshub-source/index.js",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Derive the condition for constructive interference in thin films and apply it to Newton’s rings.",
+            "Calculate the numerical aperture and acceptance angle for a given fibre."
+          ]
+        },
+        {
+          "label": "Practice set 2 · no verified paper",
+          "questions": [
+            "Explain the construction and working of a He–Ne laser with an energy-level diagram.",
+            "Compare the time-dependent and time-independent Schrödinger equations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graphics",
+      "code": "24AF2EGRES204",
+      "title": "Engineering Graphics",
+      "pdfUrl": "/pdf/syllabus/EG_Engineering_Graphics.pdf",
+      "pages": "38-39",
+      "units": [
+        {
+          "title": "Introduction to Engineering Drawing",
+          "topics": [
+            "Drawing instruments & lettering",
+            "Plain, diagonal & vernier scales",
+            "Orthographic projection",
+            "Sectional views & dimensioning",
+            "True length & intersection"
+          ],
+          "example": {
+            "question": "At scale 1:50, how long is the drawing of a 3 m edge?",
+            "solution": "Convert 3 m to 3000 mm before applying the scale factor 1/50.",
+            "answer": "60 mm"
+          }
+        },
+        {
+          "title": "Projection of Points & Lines",
+          "topics": [
+            "Points in four quadrants",
+            "Lines inclined to both planes",
+            "True length & inclination",
+            "Traces of a line"
+          ],
+          "example": {
+            "question": "A 100 mm line is inclined 60° to the horizontal plane. Find its top-view length.",
+            "solution": "The projected length is the component parallel to the plane, so multiply true length by cos 60°.",
+            "answer": "50 mm"
+          }
+        },
+        {
+          "title": "Projection of Planes & Solids",
+          "topics": [
+            "Planes inclined to one plane",
+            "Auxiliary plane method",
+            "Prisms & pyramids",
+            "Cylinders & cones",
+            "Axis inclined to both planes"
+          ],
+          "example": {
+            "question": "A circular plate is parallel to the vertical plane. Which principal view gives true shape?",
+            "solution": "An orthographic projection preserves true shape on a parallel plane. The view on the vertical plane is the front view.",
+            "answer": "A circle in front view."
+          }
+        },
+        {
+          "title": "Sections & Development of Surfaces",
+          "topics": [
+            "Sections of solids",
+            "Section planes & true shape",
+            "Methods of development",
+            "Lateral surface development"
+          ],
+          "example": {
+            "question": "Develop the lateral surface of a right cylinder of diameter 40 mm and height 70 mm.",
+            "solution": "Cut along one generator and unroll. The width equals the base circumference πD and the height is unchanged.",
+            "answer": "Rectangle ≈ 125.664 mm × 70 mm"
+          }
+        },
+        {
+          "title": "Orthographic & Isometric Views",
+          "topics": [
+            "Methods of projection",
+            "Orthographic views",
+            "Isometric axes, lines & planes",
+            "Isometric scale",
+            "Isometric drawing"
+          ],
+          "example": {
+            "question": "What angle separates adjacent positive isometric axes on paper?",
+            "solution": "The three projected positive axes are equally spaced around one full turn. Divide 360° by three.",
+            "answer": "120°"
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "noteshub-source/index.js",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Draw the projections of a line inclined to both reference planes and find its true length.",
+            "Develop the lateral surface of a truncated cone."
+          ]
+        },
+        {
+          "label": "Practice set 2 · no verified paper",
+          "questions": [
+            "Draw the isometric view of an object from the given orthographic views.",
+            "Show the true shape of a section of a hexagonal pyramid cut by an inclined plane."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bee",
+      "code": "24AF1000ES206",
+      "title": "Basic Electrical and Electronics Engineering",
+      "pdfUrl": "/pdf/syllabus/BEEE_Basic_Electrical_and_Electronics_Engineering.pdf",
+      "pages": "41-42",
+      "units": [
+        {
+          "title": "Electrical Circuits",
+          "topics": [
+            "Ohm’s & Kirchhoff’s laws",
+            "Nodal & mesh analysis",
+            "Star–delta transformation",
+            "RMS & average values",
+            "RLC series & parallel circuits"
+          ],
+          "example": {
+            "question": "Two resistors of 6 Ω and 3 Ω are in parallel across 12 V. Find total current.",
+            "solution": "Both branches have 12 V. Divide by each resistance and sum the branch currents by Kirchhoff’s current law.",
+            "answer": "6 A"
+          }
+        },
+        {
+          "title": "Electrical Machines",
+          "topics": [
+            "DC motor construction & working",
+            "Back EMF & torque equation",
+            "Induction motor principle",
+            "Single-phase transformer",
+            "EMF equation, losses & regulation"
+          ],
+          "example": {
+            "question": "A DC motor has armature voltage 220 V, current 10 A and armature resistance 0.5 Ω. Ignore brush drop. Find back emf.",
+            "solution": "Subtract the armature resistance drop from the applied voltage. The drop is 10 × 0.5 V.",
+            "answer": "215 V"
+          }
+        },
+        {
+          "title": "Rectifiers & Power Supplies",
+          "topics": [
+            "PN junction diode & V–I characteristics",
+            "Avalanche breakdown",
+            "Full-wave bridge rectifier",
+            "Capacitor filter",
+            "Zener regulator & 78xx/79xx"
+          ],
+          "example": {
+            "question": "What ripple frequency follows full-wave rectification of a 50 Hz sine wave?",
+            "solution": "Both half cycles contribute a pulse. The output pattern repeats twice per input cycle.",
+            "answer": "100 Hz"
+          }
+        },
+        {
+          "title": "BJT & Amplifiers",
+          "topics": [
+            "PNP & NPN structures",
+            "CE, CB & CC current gains",
+            "Input & output characteristics",
+            "DC load line & biasing",
+            "RC-coupled amplifier response"
+          ],
+          "example": {
+            "question": "An active-mode transistor has common-emitter DC current gain 80 and base current 50 μA. Estimate collector current.",
+            "solution": "Multiply base current by β and divide the result in μA by 1000 to get mA.",
+            "answer": "4 mA"
+          }
+        },
+        {
+          "title": "Measurements & Instrumentation",
+          "topics": [
+            "Functional elements of an instrument",
+            "Moving coil & moving iron meters",
+            "Ammeter, voltmeter & wattmeter",
+            "Energy meter",
+            "Multimeter & DSO"
+          ],
+          "example": {
+            "question": "A constant 750 W load operates for 4 h. What energy does the meter record?",
+            "solution": "Convert watts to kilowatts before multiplying by the number of hours.",
+            "answer": "3 kWh"
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "noteshub-source/index.js",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Find the current through a given branch using nodal analysis.",
+            "A series RLC circuit is supplied at 50 Hz — compute impedance, current and power factor."
+          ]
+        },
+        {
+          "label": "Practice set 2 · no verified paper",
+          "questions": [
+            "Derive the EMF equation of a single-phase transformer.",
+            "Explain the working of a full-wave bridge rectifier with a capacitor filter."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emechanics",
+      "code": "24AF1EMES104",
+      "title": "Engineering Mechanics",
+      "pdfUrl": "/pdf/syllabus/E_Mechanics_Engineering_Mechanics.pdf",
+      "pages": "20-21",
+      "units": [
+        {
+          "title": "Fundamental Principles and Force Systems",
+          "topics": [
+            "Idealization and supports",
+            "Free-body diagrams",
+            "Laws of motion",
+            "Resolution and composition of forces",
+            "Moments, couples, Lami and Varignon theorems"
+          ],
+          "example": {
+            "question": "A particle experiences 3 N east and 4 N north. Find the resultant magnitude.",
+            "solution": "The two components are perpendicular. Square them, add, and take the square root.",
+            "answer": "5 N"
+          }
+        },
+        {
+          "title": "Equilibrium, Centroid, Moment of Inertia and Friction",
+          "topics": [
+            "Coplanar force systems",
+            "Centroid of composite shapes",
+            "Moment of inertia of plane sections",
+            "Coulomb laws and angle of friction",
+            "Wedges and sliding friction"
+          ],
+          "example": {
+            "question": "Find the x-coordinate of the centroid of two non-overlapping areas of 2 and 3 m² with centroids at x = 1 and 4 m.",
+            "solution": "Sum first moments about the y-axis and divide by total area. The numerator is 2 × 1 + 3 × 4 m³.",
+            "answer": "2.8 m"
+          }
+        },
+        {
+          "title": "Beams and Trusses",
+          "topics": [
+            "Beam types and loads",
+            "Simply supported reactions",
+            "Continuous beams",
+            "Truss types",
+            "Methods of joints and sections"
+          ],
+          "example": {
+            "question": "A simply supported 6 m beam carries a downward 12 kN load 2 m from the left. Ignore self-weight. Find the right reaction.",
+            "solution": "Take moments about the left support. The right reaction times 6 m balances 12 kN times 2 m.",
+            "answer": "4 kN upward"
+          }
+        },
+        {
+          "title": "Kinematics",
+          "topics": [
+            "Rectilinear motion",
+            "Constant and variable acceleration",
+            "Motion diagrams",
+            "Motion under gravity",
+            "Projectile and relative velocity"
+          ],
+          "example": {
+            "question": "A particle starts at 2 m/s and accelerates along its velocity at 3 m/s² for 4 s. Find displacement.",
+            "solution": "For constant acceleration, add ut and at²/2. Here the two terms are 8 m and 24 m.",
+            "answer": "32 m"
+          }
+        },
+        {
+          "title": "Kinetics, Work, Power and Energy",
+          "topics": [
+            "D'Alembert principle",
+            "Translation of rigid bodies",
+            "Work and potential energy",
+            "Power and conservation of energy",
+            "Collisions and impulse-momentum"
+          ],
+          "example": {
+            "question": "How much net work speeds a 2 kg particle from 3 to 5 m/s?",
+            "solution": "Net work equals change in kinetic energy. Multiply half the mass by the difference of squared speeds.",
+            "answer": "16 J"
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "data/noteshub-missing-subjects.json",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Draw the free-body diagram and find the resultant of a coplanar force system.",
+            "Determine support reactions for a simply supported beam and solve a truss by the method of joints.",
+            "Use work-energy or impulse-momentum to solve a particle motion problem."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "code": "24AF1000VS109",
+      "title": "Communication Skills",
+      "pdfUrl": "/pdf/syllabus/CS_Communication_Skills.pdf",
+      "pages": "28-29",
+      "units": [
+        {
+          "title": "Communication and Comprehension",
+          "topics": [
+            "Communication process and barriers",
+            "Types of communication",
+            "Reading strategies",
+            "Listening strategies",
+            "Comprehension"
+          ],
+          "example": {
+            "question": "A student says ‘send it soon’ and a teammate misses the deadline. Repair the message.",
+            "solution": "The object and deadline are ambiguous. Name the file, channel and time, then request confirmation.",
+            "answer": "Email the lab report by 3 pm today and confirm receipt."
+          }
+        },
+        {
+          "title": "Speaking and Presentation",
+          "topics": [
+            "Verbal and non-verbal communication",
+            "Group discussion",
+            "Public speaking",
+            "Interviews",
+            "Presentation, extempore and elocution"
+          ],
+          "example": {
+            "question": "How can you disagree constructively in a group discussion about a design?",
+            "solution": "Acknowledge a benefit first. State one specific concern and invite a comparison based on evidence.",
+            "answer": "This design saves space. Could we compare its cost with the current design?"
+          }
+        },
+        {
+          "title": "Phonetics and Speech",
+          "topics": [
+            "Speech organs",
+            "English sounds",
+            "Phonetic transcription",
+            "Phonemic script",
+            "Articulation"
+          ],
+          "example": {
+            "question": "How do the initial sounds of ‘pin’ and ‘bin’ contrast?",
+            "solution": "Both /p/ and /b/ are bilabial stops. Their phonemic contrast in English involves voicing.",
+            "answer": "/p/ is voiceless and /b/ is voiced."
+          }
+        },
+        {
+          "title": "Grammar and Vocabulary",
+          "topics": [
+            "Tenses",
+            "Articles and prepositions",
+            "Auxiliaries and modals",
+            "Synonyms and antonyms",
+            "Common errors"
+          ],
+          "example": {
+            "question": "Choose ‘a’ or ‘an’ before ‘university’ and explain.",
+            "solution": "Choose by the initial sound. University starts with the consonant sound /j/, like the start of ‘yes’.",
+            "answer": "A university."
+          }
+        },
+        {
+          "title": "Technical and Professional Writing",
+          "topics": [
+            "Good language and style",
+            "Email writing",
+            "Technical reports",
+            "Letters and applications",
+            "Job application and resume"
+          ],
+          "example": {
+            "question": "Write an email subject requesting a review of a project draft by Friday.",
+            "solution": "A useful subject states the action, the document and the deadline. Avoid vague words such as ‘urgent’.",
+            "answer": "Please review the project draft by Friday"
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "data/noteshub-missing-subjects.json",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Explain barriers to communication and suggest remedies.",
+            "Prepare a technical report and a professional resume for a specified situation.",
+            "Transcribe selected words using phonemic symbols and correct common grammatical errors."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcme",
+      "code": "24AF2CMEES208",
+      "title": "Basic Civil and Mechanical Engineering",
+      "pdfUrl": "/pdf/syllabus/BCME_Basic_Civil_and_Mechanical_Engineering.pdf",
+      "pages": "44-45",
+      "units": [
+        {
+          "title": "Civil module 1 · Civil Engineering and Materials",
+          "topics": [
+            "Scope of civil engineering",
+            "Cement, concrete, bricks and steel",
+            "Material properties",
+            "Construction materials",
+            "FRP and composite materials"
+          ],
+          "example": {
+            "question": "Why might a designer use steel reinforcement near the bottom of a simply supported concrete beam under gravity loading at midspan?",
+            "solution": "Sagging at midspan puts the lower fibres in tension. Plain concrete is relatively weak in tension.",
+            "answer": "The steel carries tensile force where the beam tends to crack."
+          }
+        },
+        {
+          "title": "Civil module 2 · Building Components and Planning",
+          "topics": [
+            "Building components",
+            "Building planning",
+            "Foundations and floors",
+            "Walls, roofs and staircases",
+            "Building services"
+          ],
+          "example": {
+            "question": "Distinguish a lintel from a foundation by following the load path.",
+            "solution": "A lintel spans an opening and passes loads to the sides. The supporting structure ultimately transfers loads to the ground.",
+            "answer": "The lintel bridges an opening. The foundation transfers structural loads to soil or rock."
+          }
+        },
+        {
+          "title": "Civil module 3 · Surveying",
+          "topics": [
+            "Principles of surveying",
+            "Baselines and offsets",
+            "Levelling",
+            "Plane table surveying",
+            "Contours and applications"
+          ],
+          "example": {
+            "question": "A benchmark is at 100 m. A backsight is 1.25 m and a foresight is 2.10 m from one setup. Find the new reduced level.",
+            "solution": "Add the backsight to the benchmark elevation to get instrument height. Subtract the foresight.",
+            "answer": "99.15 m"
+          }
+        },
+        {
+          "title": "Mechanical unit 1 · Thermodynamics, Engines and Power Plants",
+          "topics": [
+            "Laws of thermodynamics",
+            "IC engines",
+            "Two-stroke and four-stroke engines",
+            "Gas, thermal and nuclear power plants",
+            "Automobiles"
+          ],
+          "example": {
+            "question": "A closed system absorbs 500 J of heat and does 180 J of work. Neglect kinetic and potential energy changes. Find ΔU.",
+            "solution": "Take heat into the system and work by the system as positive. Apply the first law ΔU = Q − W.",
+            "answer": "320 J"
+          }
+        },
+        {
+          "title": "Mechanical unit 2 · Machines, Design and Manufacturing",
+          "topics": [
+            "Machine mechanisms",
+            "Design basics and factor of safety",
+            "Fasteners and materials",
+            "Lathe, drilling and milling",
+            "Casting"
+          ],
+          "example": {
+            "question": "For a material with yield strength 240 MPa, find allowable stress using a factor of safety of 3 against yielding.",
+            "solution": "Use allowable stress = yield strength divided by factor of safety for this simple static design criterion.",
+            "answer": "80 MPa"
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "data/noteshub-missing-subjects.json",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Explain the functions of common building components and compare foundation types.",
+            "State the laws of thermodynamics and describe an IC engine cycle.",
+            "Select a manufacturing process for a component and justify the choice using material and safety considerations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eeeenv",
+      "code": "24AF1EEEES209",
+      "title": "Energy and Environmental Engineering",
+      "pdfUrl": "/pdf/syllabus/EEE_Energy_and_Environmental_Engineering.pdf",
+      "pages": "46-47",
+      "units": [
+        {
+          "title": "Environment and Sustainability",
+          "topics": [
+            "Environment and ecology",
+            "Types of environment",
+            "Segments of environment",
+            "Environmental pollution",
+            "Ecosystem components"
+          ],
+          "example": {
+            "question": "Classify algae, grazing fish and dissolved oxygen as biotic or abiotic in a pond.",
+            "solution": "Biotic components are organisms. A dissolved chemical can support organisms without being alive.",
+            "answer": "Algae and fish are biotic. Dissolved oxygen is abiotic."
+          }
+        },
+        {
+          "title": "Conventional Power Generation",
+          "topics": [
+            "Gas turbine power plants",
+            "Hydroelectric power plants",
+            "Nuclear power plants",
+            "Plant components",
+            "Environmental impacts"
+          ],
+          "example": {
+            "question": "Estimate hydroelectric output for flow 2 m³/s, net head 10 m and overall efficiency 0.8. Use ρ = 1000 kg/m³ and g = 9.81 m/s².",
+            "solution": "Multiply ρgQH by efficiency. Convert watts to kilowatts by dividing by 1000.",
+            "answer": "156.96 kW"
+          }
+        },
+        {
+          "title": "Renewable Energy and Fuels",
+          "topics": [
+            "Solar, hydro and tidal energy",
+            "Wind and biomass energy",
+            "Geothermal energy",
+            "Coal, petroleum and natural gas",
+            "Energy and environment"
+          ],
+          "example": {
+            "question": "A solar array delivers an average of 1.5 kW during 4 hours. How much energy is supplied in that interval?",
+            "solution": "Multiply average power by duration. No additional efficiency factor is needed because the output power is given.",
+            "answer": "6 kWh"
+          }
+        },
+        {
+          "title": "Air Pollution",
+          "topics": [
+            "Air pollutants and sources",
+            "Acid rain",
+            "Greenhouse effect",
+            "Global warming",
+            "Control of air pollution"
+          ],
+          "example": {
+            "question": "How can burning sulfur-containing fuel contribute to acidic deposition?",
+            "solution": "Combustion releases sulfur dioxide. Atmospheric oxidation and reactions with water can form sulfuric acid, which can reach the ground in precipitation.",
+            "answer": "Sulfur dioxide is a precursor of sulfuric acid in acid rain."
+          }
+        },
+        {
+          "title": "Water and Soil Pollution",
+          "topics": [
+            "Water pollutants and sources",
+            "Waterborne diseases",
+            "Activated sludge process",
+            "Soil pollution",
+            "Remediation and prevention"
+          ],
+          "example": {
+            "question": "A treatment step lowers suspended solids from 200 to 30 mg/L at equal inlet and outlet flow. Calculate removal efficiency.",
+            "solution": "Subtract outlet concentration from inlet concentration, divide by inlet concentration, and multiply by 100.",
+            "answer": "85%"
+          }
+        }
+      ],
+      "pyqs": [],
+      "practiceSource": "data/noteshub-missing-subjects.json",
+      "practiceSets": [
+        {
+          "label": "Practice set 1 · no verified paper",
+          "questions": [
+            "Compare gas turbine, hydroelectric and nuclear power generation with respect to working and environmental impact.",
+            "Explain the working of a solar or wind energy conversion system.",
+            "Discuss sources, effects and control methods for air, water and soil pollution."
+          ]
+        }
+      ]
+    }
+  ]
+}
