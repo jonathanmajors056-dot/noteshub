@@ -1,0 +1,14 @@
+name = "noteshub"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "tmp/noteshub-deploy"
+
+[[kv_namespaces]]
+binding = "PAYMENT_KV"
+id = "db58bd79a4fc438e9807e68c0d339445"
+preview_id = "a6bc47c4baf246379f34d877aa1aad60"
+
+[[d1_databases]]
+binding = "PAYMENT_DB"
+database_name = "noteshub-payment-ledger-qa"
+database_id = "a2ade5eb-0221-46b4-b4a4-0a1340ecc936"
+

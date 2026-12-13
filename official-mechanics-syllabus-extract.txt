@@ -1,0 +1,97 @@
+Department of Mechanical Engineering
+Proposed First year structure 23-24 as per NEP 2020
+Semester I
+Course Category Course Title Teaching Scheme Evaluation Scheme
+Category under NEP
+No. of
+L T P CA MSE ESE Total
+Credits
+Mandatory Induction Program 3-weeks duration in the beginning of the semester
+BSC1 Mandatory:
+Engineering Mathematics- I 3 1 - 4
+Major
+ESC1 Mandatory:
+Engineering Graphics 2 - 2
+Major
+ESC2
+Minor Basic Electronics 2 - - 2
+BSC2 Open Engineering Physics/Engg.
+3 - - 3
+Electives Chemistry
+HSSM1 Ability
+Enhance Communication Skill 2 - - 2
+course
+ESC3 Open Energy and
+Electives Environment - - Audit
+(Self Study) Engineering
+BSC3 Open Engineering Physics Lab/Engg.
+- - 2 1
+Electives Chemistry lab
+ESC4 Skill
+Enhancemen Engineering Graphics Lab - - 4 2
+t course
+HSSM2 Ability
+Enhance Communication Skills Lab - - 2 1
+course
+PCC1 Vocational Workshop practice such as
+4 2
+Skill courses fitting, welding, turning, etc
+HSSM3 Co-
+Life skill in modern life
+curricular 1 - 1
+/Health and Yoga /UHV
+courses
+ESC4
+Minor Basic Electronics Lab 2 1
+Total 14 1 14 330 100 420 850 21
+Semester II
+Course Category Course Title Teaching Scheme Evaluation Scheme
+Category under NEP
+No. of
+L T P CA MSE ESE Total
+Credits
+BSC4 Mandatory:
+Engineering Mathematics- II 3 1 - 4
+Major
+ESC5 Mandatory:
+Engineering Mechanics 3 - 3
+Major
+ESC6
+Minor Computer Programming 2 - - 2
+BSC5 Open Engineering Physics/Engg.
+3 - - 3
+Electives Chemistry
+ESC3 Open Energy and
+Electives Environment - - Audit
+(Self Study) Engineering
+BSC6 Open Engineering Physics Lab/Engg.
+- - 2 1
+Electives Chemistry lab
+ESC7
+Minor Computer Programmimg Lab - - 2 1
+HSSM4 Ability
+Report writing and
+Enhance 1 1 2
+presentation skills
+course
+PCC2 Skill
+Enhancemen Auto Cad 2 1
+t course
+PCC3 Vocational Basic Mechanical Practices
+2 1
+Skill courses skill based training
+ESC8 Indian
+Knowledge Ancient weapons Technology 1
+System
+HSSM3 Co-
+NSS/NCC/
+curricular 4 2
+Sports
+courses
+ESC9
+Minor Engg Mechanics Lab 2 1
+Total 12 2 14 22
+Total Credit 21 +22 = 43 Cr
+Plus 4 credit (120 hrs) compulsory to get the certificate in case opt for exit of operator levels such as
+CNC turning/ Mechanical Draftsman/3 D printing/Ref and Ac repair/Joining practices/vehicle
+maintenance or else no need

@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound() { return <main className="page platform-shell recovery"><span className="empty-symbol" aria-hidden="true">✧</span><span className="eyebrow">404 / Uncharted orbit</span><h1>This signal isn’t here.</h1><p>The page may have moved, or this opportunity is no longer in the library. There is still plenty to explore.</p><div className="hero-actions"><Link className="button" href="/discover">Open Discover ↗</Link><Link className="button ghost" href="/">Back to your universe →</Link></div></main>; }

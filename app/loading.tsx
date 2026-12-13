@@ -1,0 +1,1 @@
+export default function Loading() { return <main className="page platform-shell" aria-busy="true"><div className="recovery" role="status"><span className="empty-symbol" aria-hidden="true">✦</span><p>Opening your next orbit…</p><div className="skeleton-card" style={{ width: "100%", minHeight: 250 }} /></div></main>; }

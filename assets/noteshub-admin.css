@@ -1,0 +1,21 @@
+#nh-admin-nav { border: 1px solid #d6a4ff55; background: #d6a4ff12; color: #dfbcff; border-radius: 999px; padding: 8px 13px; font: inherit; cursor: pointer; }
+.nh-admin-panel { position: fixed; inset: 5vh 4vw; z-index: 1000; overflow: auto; padding: 28px; color: #edf0f6; background: #0c1119f8; border: 1px solid #d6a4ff55; border-radius: 22px; box-shadow: 0 24px 80px #000b; }
+.nh-admin-head { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.nh-admin-head h2 { margin: 0; font-size: 26px; }
+.nh-admin-close { border: 0; background: transparent; color: #dce5ef; font-size: 30px; cursor: pointer; }
+.nh-admin-caption, .nh-admin-message { color: #9caabe; line-height: 1.6; font-size: 12px; }
+.nh-admin-message.is-error { color: #ff9f9f; }
+.nh-admin-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 20px 0; }
+.nh-admin-metric { padding: 14px; border: 1px solid #ffffff16; border-radius: 14px; background: #ffffff06; }
+.nh-admin-metric strong, .nh-admin-metric span { display: block; }
+.nh-admin-metric strong { font-size: 24px; color: #dfbcff; }
+.nh-admin-metric span { margin-top: 4px; color: #8e9caf; font-size: 10px; }
+.nh-admin-form { display: grid; gap: 12px; margin-top: 18px; padding: 18px; border: 1px solid #ffffff16; border-radius: 16px; }
+.nh-admin-form h3 { margin: 0 0 3px; font-size: 15px; }
+.nh-admin-field { display: grid; gap: 6px; color: #a7b3c1; font-size: 11px; }
+.nh-admin-field input, .nh-admin-field select, .nh-admin-field textarea { width: 100%; box-sizing: border-box; border: 1px solid #ffffff1c; border-radius: 9px; padding: 10px; color: #eef3f8; background: #05080d; font: inherit; }
+.nh-admin-field textarea { min-height: 84px; resize: vertical; }
+.nh-admin-button { justify-self: start; border: 1px solid #7ce9ff66; border-radius: 999px; padding: 10px 15px; color: #d9f8ff; background: #7ce9ff12; cursor: pointer; font: inherit; }
+.nh-admin-signals { margin-top: 18px; padding: 18px; border: 1px solid #ffffff16; border-radius: 16px; }.nh-admin-signals h3 { margin: 0 0 8px; font-size: 15px; }.nh-admin-signal { margin: 6px 0; color: #a7b3c1; font: 11px/1.5 var(--mono, monospace); }
+.nh-admin-history { display: grid; gap: 8px; margin-top: 18px; padding: 18px; border: 1px solid #ffffff16; border-radius: 16px; }.nh-admin-history h3 { margin: 0 0 4px; font-size: 15px; }.nh-admin-history-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid #ffffff12; color: #a7b3c1; font: 11px/1.5 var(--mono, monospace); }.nh-admin-history-row .nh-admin-button { padding: 7px 10px; font-size: 10px; }
+@media (max-width: 680px) { .nh-admin-panel { inset: 2vh 3vw; padding: 18px; }.nh-admin-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "emechanics",
+    "branch": "first",
+    "semester": 1,
+    "code": "24AF1EMES104",
+    "title": "Engineering Mechanics",
+    "scheme": "NEP 2020 · AY 2024-25",
+    "credits": 3,
+    "minutes": 44,
+    "updated": "Dec 2026",
+    "summary": "Statics, equilibrium, beams, trusses, kinematics, kinetics, work, power, energy and impulse-momentum.",
+    "tags": ["Statics", "Kinematics", "Dynamics"],
+    "units": [
+      {"title":"Fundamental Principles and Force Systems","focus":"Model the body, identify the forces and draw a correct free-body diagram.","topics":["Idealization and supports","Free-body diagrams","Laws of motion","Resolution and composition of forces","Moments, couples, Lami and Varignon theorems"]},
+      {"title":"Equilibrium, Centroid, Moment of Inertia and Friction","focus":"Use analytical or graphical equilibrium and then quantify geometry and friction.","topics":["Coplanar force systems","Centroid of composite shapes","Moment of inertia of plane sections","Coulomb laws and angle of friction","Wedges and sliding friction"]},
+      {"title":"Beams and Trusses","focus":"Calculate reactions and internal force using the right idealization.","topics":["Beam types and loads","Simply supported reactions","Continuous beams","Truss types","Methods of joints and sections"]},
+      {"title":"Kinematics","focus":"Relate displacement, velocity and acceleration for particles and projectiles.","topics":["Rectilinear motion","Constant and variable acceleration","Motion diagrams","Motion under gravity","Projectile and relative velocity"]},
+      {"title":"Kinetics, Work, Power and Energy","focus":"Connect force and motion with work-energy and impulse-momentum methods.","topics":["D'Alembert principle","Translation of rigid bodies","Work and potential energy","Power and conservation of energy","Collisions and impulse-momentum"]}
+    ],
+    "pyqs": [{"year":"AI-generated practice prompts · not official PYQs","questions":["Draw the free-body diagram and find the resultant of a coplanar force system.","Determine support reactions for a simply supported beam and solve a truss by the method of joints.","Use work-energy or impulse-momentum to solve a particle motion problem."]}],
+    "questionBankUrl": "/api/content/engineering-mechanics-question-bank",
+    "questionBankLabel": "Protected 60-question bank"
+  },
+  {
+    "id": "communication",
+    "branch": "first",
+    "semester": 1,
+    "code": "24AF1000VS109",
+    "title": "Communication Skills",
+    "scheme": "NEP 2020 · AY 2024-25",
+    "credits": 2,
+    "minutes": 34,
+    "updated": "Dec 2026",
+    "summary": "Professional communication through reading, listening, speaking, phonetics, grammar, emails, reports and resumes.",
+    "tags": ["Speaking", "Grammar", "Technical writing"],
+    "units": [
+      {"title":"Communication and Comprehension","focus":"Understand the communication process and read or listen for meaning.","topics":["Communication process and barriers","Types of communication","Reading strategies","Listening strategies","Comprehension"]},
+      {"title":"Speaking and Presentation","focus":"Build clear spoken communication for academic and professional situations.","topics":["Verbal and non-verbal communication","Group discussion","Public speaking","Interviews","Presentation, extempore and elocution"]},
+      {"title":"Phonetics and Speech","focus":"Use speech organs and phonemic notation to improve pronunciation.","topics":["Speech organs","English sounds","Phonetic transcription","Phonemic script","Articulation"]},
+      {"title":"Grammar and Vocabulary","focus":"Accuracy comes from controlling tense, articles, prepositions and word choice.","topics":["Tenses","Articles and prepositions","Auxiliaries and modals","Synonyms and antonyms","Common errors"]},
+      {"title":"Technical and Professional Writing","focus":"Write concise documents that a technical reader can act on.","topics":["Good language and style","Email writing","Technical reports","Letters and applications","Job application and resume"]}
+    ],
+    "pyqs": [{"year":"AI-generated practice prompts · not official PYQs","questions":["Explain barriers to communication and suggest remedies.","Prepare a technical report and a professional resume for a specified situation.","Transcribe selected words using phonemic symbols and correct common grammatical errors."]}]
+  },
+  {
+    "id": "bcme",
+    "branch": "first",
+    "semester": 2,
+    "code": "24AF2CMEES208",
+    "title": "Basic Civil & Mechanical Engineering",
+    "scheme": "NEP 2020 · AY 2024-25",
+    "credits": 3,
+    "minutes": 42,
+    "updated": "Dec 2026",
+    "summary": "Civil engineering materials, building planning, surveying, thermodynamics, engines, machines, manufacturing and safety.",
+    "tags": ["Civil", "Thermodynamics", "Manufacturing"],
+    "units": [
+      {"title":"Civil Engineering and Materials","focus":"Recognize the materials and systems that make the built environment work.","topics":["Scope of civil engineering","Cement, concrete, bricks and steel","Material properties","Construction materials","Sustainable construction"]},
+      {"title":"Building Components and Planning","focus":"Translate a site and a brief into a safe, functional building plan.","topics":["Building components","Building planning","Foundations and floors","Walls, roofs and staircases","Building services"]},
+      {"title":"Surveying","focus":"Measure, map and set out engineering works accurately.","topics":["Principles of surveying","Chain and compass surveying","Levelling","Theodolite basics","Contours and applications"]},
+      {"title":"Thermodynamics, Engines and Power Plants","focus":"Track energy conversion from fuel to useful shaft or electrical output.","topics":["Laws of thermodynamics","IC engines","Steam and gas turbines","Hydraulic and thermal power plants","Automobiles"]},
+      {"title":"Machines, Design and Manufacturing","focus":"Connect mechanism, material, factor of safety and process selection.","topics":["Machine mechanisms","Design basics and factor of safety","Fasteners and materials","Lathe, drilling and milling","Casting"]}
+    ],
+    "pyqs": [{"year":"AI-generated practice prompts · not official PYQs","questions":["Explain the functions of common building components and compare foundation types.","State the laws of thermodynamics and describe an IC engine cycle.","Select a manufacturing process for a component and justify the choice using material and safety considerations."]}]
+  },
+  {
+    "id": "eeeenv",
+    "branch": "first",
+    "semester": 2,
+    "code": "24AF1EEEES209",
+    "title": "Energy & Environmental Engineering",
+    "scheme": "NEP 2020 · AY 2024-25",
+    "credits": 3,
+    "minutes": 38,
+    "updated": "Dec 2026",
+    "summary": "Environmental systems, conventional and renewable power generation, air pollution, and water and soil pollution.",
+    "tags": ["Energy", "Environment", "Pollution"],
+    "units": [
+      {"title":"Environment and Sustainability","focus":"Frame engineering decisions around ecosystem limits and resource use.","topics":["Environment and ecology","Natural resources","Sustainable development","Energy demand","Environmental impact"]},
+      {"title":"Conventional Power Generation","focus":"Compare the conversion chains, efficiencies and impacts of major conventional plants.","topics":["Gas turbine power plants","Hydroelectric power plants","Nuclear power plants","Plant components","Environmental impacts"]},
+      {"title":"Renewable Energy and Fuels","focus":"Match a renewable resource to its conversion technology and site conditions.","topics":["Solar, hydro and tidal energy","Wind and biomass energy","Geothermal energy","Coal, petroleum and natural gas","Energy and environment"]},
+      {"title":"Air Pollution","focus":"Identify sources, effects and control technologies for polluted air.","topics":["Air pollutants and sources","Effects on health and environment","Particulate control","Gaseous pollutant control","Air quality"]},
+      {"title":"Water and Soil Pollution","focus":"Protect receiving systems by tracing pollutants from source to treatment.","topics":["Water pollutants and sources","Water quality parameters","Wastewater treatment","Soil pollution","Remediation and prevention"]}
+    ],
+    "pyqs": [{"year":"AI-generated practice prompts · not official PYQs","questions":["Compare gas turbine, hydroelectric and nuclear power generation with respect to working and environmental impact.","Explain the working of a solar or wind energy conversion system.","Discuss sources, effects and control methods for air, water and soil pollution."]}]
+  }
+]

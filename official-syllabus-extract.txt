@@ -1,0 +1,1325 @@
+Dr.BabasahebAmbedkarTechnologicalUniversity
+First Year in B. Tech. (Computer Engineering) Syllabus
+Aligned with New Education Policy 2020
+With effective from 2023 - 2024
+(University Department only)
+Department of Computer Engineering
+Dr. Babasaheb Ambedkar Technological University, Lonere - 402103
+www.cse.dbatu.ac.in
+DepartmentofComputerEngineering 1
+Dr.BabasahebAmbedkarTechnologicalUniversity
+FirstYear in B. Tech.in Computer Engineering
+CourseCurriculum Aligned withNew EducationPolicy 2020
+(with effective from AcademicYear 2023-2024)
+FirstSemester
+Weekly Examination
+Type
+Hours Scheme
+Course Code of Course Name Credit
+Course
+L P CA MSE ESE
+Environmental Scienceand
+COEMD111 2 2 20 20 60 3
+Engineering
+BSC
+COEMD112 Set Theory andLogic 3 - 20 20 60 3
+COEES113 Engineering Mathematics -I 4 - 20 20 60 4
+COEES114 ESC Engineering Chemistry 3 - 20 20 60 3
+COEES115 DigitalElectronics 3 - 20 20 60 3
+COESE116 VSEC CProgramming 1 2 60 - 40 2
+COEAE114L ESC Engineering ChemistryLab - 2 60 - 40 1
+COEAE117L ESC DigitalElectronicsLab - 2 60 - 40 1
+A. NSS
+COECC118 CC B. NCC 1 2 60 - 40 2
+C. Yoga Education
+Total 17 10 340 100 460 22
+CourseType and Acronyms used
+1. BasicScienceCourse(BSC) L - Lecture,
+2. Engineering ScienceCourse (ESC) P / PR - Practical,
+3. Program CoreCourse(PCC) CA - ContinuousAssessment, TH- Theory,
+4. Vocational Skill EnhancementCourse MSE - MidSemesterExamination,
+(VSEC) ESE - EndSemester Examination,
+5. Co-curricular Course(CC) CR- Credit
+6. Ability EnhancementCourse (AEC)
+7. IndianKnowledgeSystem (IKS)
+DepartmentofComputerEngineering 2
+Dr.BabasahebAmbedkarTechnologicalUniversity
+FirstYear in B. Tech.in Computer Engineering
+CourseCurriculum Aligned withNew EducationPolicy 2020
+(with effective from AcademicYear 2023-2024)
+Second Semester
+Weekly Examination
+Typeof Hours Scheme
+Course Code Course Name Credit
+Course
+L P CA MSE ESE
+COEMD121 BSC Statisticsand Probability 3 - 20 20 60 3
+COEMD122 AEC Communication Skills 2 - 20 20 60 2
+COEES123 ESC Engineering Mathematics-II 4 - 20 20 60 4
+COEES124 ESC Engineering Physics 3 - 20 20 60 3
+COEMJ125 PCC OOP inC++ 3 - 20 20 60 3
+WebSite Development and MS
+COESE126 VSEC 1 2 60 - 40 2
+Office
+COEES124L ESC Engineering PhysicsLab - 2 60 - 40 1
+COEMD122L BSC DataSciencewith Python - 2 60 - 40 1
+COEMJ125L PCC OOP Lab - 2 60 - 40 1
+COECC127 CC Communication SkillsLab - 2 60 - 40 1
+COEIK1228 IKS HindustaniMusic - 2 60 - 40 1
+Total 16 12 460 100 540 22
+Exit Requirementstoaward Certificate in ComputerEngineering(any twocoursesfrom
+following courses)
+MobileApplication Development
+COESE1X1 VSEC 1 6 60 40 - 4
+for iOS Devices
+MobileApplication Development
+COESE1X2 VSEC 1 6 60 40 - 4
+for Android Devices
+COESE1X3 VSEC DroneTechnology 1 6 60 40 - 4
+COESE1X4 CC Enterpreneurship 1 6 60 40 4
+CourseType andAcronyms used
+1. BasicScienceCourse(BSC) L - Lecture,TH - Theory,
+2. Engineering ScienceCourse (ESC) P / PR - Practical,
+3. Program CoreCourse(PCC) CA - ContinuousAssessment,
+4. Vocational Skill EnhancementCourse (VSEC) MSE - MidSemesterExamination,
+5. Co-curricular Course(CC) ESE - EndSemester Examination,
+6. Ability EnhancementCourse (AEC) CR- Credit.
+8. IndianKnowledgeSystem (IKS)
+DepartmentofComputerEngineering 3
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Recommended NPTEL/SWAYAM Courses
+NPTEL (National Programme on Technology Enhanced Learning), and SWAYAM (Study Webs of
+Active-Learning for Young Aspiring Minds) are online learning platforms promoted by the
+government of India. The mapping courses are included in the university syllabus with
+NPTEL/SWAYAM courses. Students and teachers can adopt these NPTEL/SWAYAM courses for
+self-study andreference.
+UniversityCourse NPTEL/SWAYAM Course
+SemesterI
+Environment ScienceCourse byProf. SudhaGoel,
+Environmental SciencesandEngineering
+Shamik Choudhary
+Discrete MathematicsbyBennyGeorge andSajith
+Set Theory andLogic
+GopalanIIT Kharagpur
+DigitalElectronicsbyprof Gautam SahaIIT
+DigitalElectronics
+Kharagpur
+Introduction to CProgramming bySatyadev
+CProgramming
+NadkumarIIT Kanpur
+Yoga andPositivePsychology for ManagingCareer
+IndianYoga System
+and LifebyAshishPandey IIT Bombay
+SemesterII
+Probability and Statisticby SomeshKumar IIT
+Statisticsand Probability
+Kanpur
+DataSciencewith Python Python for DataSciencebyRaghunathanRengasamy
+OOP inC++ Programming inC++ ParthaPratimDas IITKanpur
+Introduction to ModernApplication Developmentby
+WebSite Development and MSOffice
+Gaurav Rainaand TanmaiGopal IITMAdaras
+Entrepreneurship (StartupCourse) Zero to OneNotesonstartup
+Appreciating HidusthaniMusic CoursebyProf.
+HindustaniMusic
+Laxmi Sriram and Srijan DeshpandeIIT Madras
+Communication Skills Communication SkillsbyT RavichandranIIT Kanpur
+DepartmentofComputerEngineering 4
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterI Examination
+Scheme Environmental Scienceand Engineering Scheme
+TH 2 Course Objectives: CA 20
+1. To create awareness of environmental catastrophes and climate
+PR 2 MSE 20
+change.
+2. Identify and analyze the different segments that constitute the
+CR 3 ESE 60
+environment andtheirinterrelationships.
+3. Recognize the value of biodiversity in maintaining ecosystem
+resilienceand providing ecosystem services.
+4. Identify sources and causesofsoil, water, airpollution andtheir
+effectsonqualityandagricultural productivity.
+5. Evaluate various approaches to solid waste management,
+includingrecycling, composting,andwaste reduction.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Environment: Introduction, Components of Environment, Types of 03 Hrs
+Environment, Brief discussion on Segments of Environment, Environmental
+Pollution, Ecosystem-Typesof Ecosystem,Componentsof Ecosystem.
+2 Air Pollution: Introduction,Briefdiscussion onairpollutants,Sourcesof Air 04 Hrs
+Pollution- Pollutants from Industry, Pollution by Automobiles; Effect of Air
+Pollutions-Acid rain, Green House Effect, Global warming; Brief discussion
+onControl of Air Pollution.
+3 Water Pollution: Introduction, Types of Water Pollutants, Sources of Water 03 Hrs
+Pollution, Methods to remove impurities in water, Treatment of Wastewater,
+Impact of Water Pollution on Human Health, Water as a carrier for the
+transmissionof diseases.
+4 Soil and Noise Pollution: Sources of Soil Pollution, Harmful Effects ofSoil 03 Hrs
+Pollution, Control of Soil Pollution, Noise Pollution- Sources, Effects and
+Control Measuresof Noise Pollution.
+5 Solid Waste Management: Classificationof SolidWaste- SourcesandTypes 03 Hrs
+of Solid Waste,Causesof SolidWaste Management-DisposalofSolid Waste,
+Recycling of Solid Waste Awareness of Environment, Role of Individuals in
+Pollution Prevention.
+Text Books:
+1. Environmental Science, V. K.Ahluwalia andSunita Malhotra.
+2. Environmental Chemistry(Sixth Edition), A. K.De.
+DepartmentofComputerEngineering 5
+Dr.BabasahebAmbedkarTechnologicalUniversity
+3. EssentialEnvironmentalStudies, S. P.Mishraand S.N. Pandey.
+DepartmentofComputerEngineering 6
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterI Examination
+Scheme SetTheory andLogic Scheme
+TH 3 Course Objectives: CA 20
+1. Analyse the logical structure of statements symbolically,
+PR - MSE 20
+including the proper use of logical connectives, predicates,
+and quantifiers.
+CR 3 ESE 60
+2. Construct truth tables, prove or disprove a hypothesis, and
+evaluatethetruth of astatementusingthe principlesoflogic.
+3. Properly use higher mathematics vocabulary and symbolic
+notationin definitions,theorems, andproblems.
+4. Solve problems and write proofs using the concepts of set
+theory, including the methods of Venn diagrams and truth
+tables.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Introduction to Propositional Logic: Propositions, truth values, Truth tables 08 Hrs
+for operators, Truth Tables of Compound Propositions, Precedence of Logical
+Operators.
+Propositional Equivalences: Logical Equivalences, ConstructingNew Logical
+Equivalences.
+Propositional Calculus:Normal Forms,Predicates.
+2 Predicates and Quantifiers: Predicates, Quantifiers: Universal and Existential, 07 Hrs
+Quantifiers with Restricted Domains, Precedence of Quantifiers, Binding
+Variables, Logical Equivalences Involving Quantifiers, Negating Quantified
+Expressions, Translating from English into LogicalExpressions, Examplesfrom
+Lewis Carroll, Nested Quantifiers: Understanding Statements Involving Nested
+Quantifiers, TheOrderof Quantifiers,Negating Nested Quantifiers.
+3 Rules of Inference: Valid Argumentsin PropositionalLogic, RulesofInference 06 Hrs
+for Propositional Logic, Using Rules of Inference to Build Arguments,
+Resolution, Fallacies.
+4 Basic notions in set Theory: Sets, Venn Diagrams, Subsets, The Size of a Set, 05 Hrs
+Power Sets, Cartesian Products, Set operations, Set Identities, Generalized
+Unions andIntersections,Cardinalityof Sets.
+5 Mathematical Induction,Basic CountingPrinciples,ThePigeonhole Principle. 05 Hrs
+Text Books:
+1. C. L. Liu, Elements of Discrete Mathematics, McGraw-Hill Publication,
+3rdEdition, 2008.
+DepartmentofComputerEngineering 7
+Dr.BabasahebAmbedkarTechnologicalUniversity
+2. Kenneth H. Rosen, Discrete Mathematics and its Applications,
+McGraw-Hill Publication,6thEdition, 2010.
+3. Y. N. Singh, Discrete Mathematical Structures, Wiley Publication, 1st
+Edition, 2010.
+4. Dr. SukhenduDey, GraphTheory withApplications, SPDPublication,1st
+Edition, 2012.
+DepartmentofComputerEngineering 8
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterI Examination
+Scheme Engineering Mathematics- I Scheme
+TH 4 Course Objectives: CA 20
+1. To know the application of Linear algebra tofind solutionsto a
+PR - MSE 20
+system of linearequations arisinginengineering problems.
+2. To know and apply the concept of partial derivatives and their
+CR 4 ESE 60
+applications to Maxima/Minima, series expansion of
+multi-valued functions.
+3. To understand theComputation ofJacobian functionsof several
+variablesand their applicationstoengineering problems
+4. Toidentify and sketch curvesinvarious coordinatesystems.
+5. To evaluate multiple integrals and their applicationstoareaand
+volume.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Linear Algebra- Matrices: The inverse of a matrix by Gauss-Jordan method; 07 Hrs
+Rank of a matrix; Normal form of a matrix; Consistency of non-homogeneous
+and homogeneous systems of linear equations; Eigenvalues and eigenvectors;
+Properties of eigen values and eigen vectors (without proofs); Cayley-
+Hamilton‟stheorem(without proof) andits applications.
+2 Partial Differentiation: Partial derivatives of first and higher orders; 07 Hrs
+Homogeneous functions– Euler’s Theorem for functions containing two and
+three variables(withproofs); Total derivatives;Changeof variables.
+3 Applications of Partial differentiation: Jacobians properties; Taylor’s and 07 Hrs
+Maclaurin’s theorems (without proofs) for functions of two variables; Maxima
+and minima of functions of two variables; Lagrange’s method of undetermined
+multipliers.
+4 Reduction Formulaeand TracingofCurves 07 Hrs
+𝜋 𝜋 𝜋
+2 2 2
+𝑛 𝑛 𝑚 𝑚
+Reduction formula for ∫𝑠𝑖𝑛 𝑥 𝑑𝑥, ∫𝑐𝑜𝑠 𝑥 𝑑𝑥, and ∫𝑠𝑖𝑛 𝑥 𝑐𝑜𝑠 𝑥 𝑑𝑥; Tracing
+0 0 0
+of standardcurves giveninthe cartesian,parametric andpolarform.
+5 Multiple Integra: Double integration in Cartesian and polar co-ordinates; 07 Hrs
+Evaluation of double integrals by changing theorder ofintegrationandchanging
+to polar form; Triple integral; Applications of multiple integrals to find area as
+doubleintegral, volumeas tripleintegral andsurfacearea.
+DepartmentofComputerEngineering 9
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Text Books:
+1. Higher Engineering Mathematics by B. S. Grewal, Khanna Publishers,
+New Delhi.
+2. Advanced Engineering Mathematics by Erwin Kreyszig, John Wiley &
+Sons,New York.
+3. A CourseinEngineering Mathematics(Vol I) byDr.B.B. Singh, Synergy
+Knowledgeware,Mumbai.
+4. A TextBookof Applied Mathematics(Vol I& II)byP.N. WartikarandJ.
+N. Wartikar,PuneVidyarthi Griha Prakashan,Pune.
+5. Higher Engineering Mathematics by H. K. Dasand Er.RajnishVerma,S.
+Chand &CO. Pvt.Ltd., New Delhi.
+ReferenceBooks:
+1. Higher Engineering Mathematics by B. V. Ramana, Tata McGraw-Hill
+Publications,NewDelhi.
+2. A TextBookof Engineering MathematicsbyPeterO’Neil, ThomsonAsia
+Pte Ltd., Singapore.
+3. Advanced Engineering Mathematics by C. R. Wylie &L. C.Barrett, Tata
+Mcgraw-HillPublishing CompanyLtd., New Delhi.
+DepartmentofComputerEngineering 10
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterI Examination
+Scheme EngineeringChemistry Scheme
+TH 3 Course Objectives: CA 20
+1. To impart knowledge of chemistry in Engineering and
+PR 2 MSE 20
+Technology.
+2. To enable the student to explain the importanceof chemistryin
+CR 4 ESE 60
+various fieldsof Engineering.
+3. To identify the chemistry concept to lay the groundwork for
+subsequent studies.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Water Treatment: Introduction, Hard and soft water, Disadvantages of hard 07 Hrs
+water, Softening of water – Ion exchange process, Hot lime –soda process,
+Hardness and its determination by EDTA method, Dissolved oxygen (DO) and
+its determination by Winkler’s method, Numerical based on hardness, Sewage
+watertreatment.
+2 Corrosion and its Control: Introduction, Fundamental reason for corrosion, 07 Hrs
+Electrochemical corrosion (WetCorrosion), Mechanismof Wet corrosion,Direct
+Chemical corrosion (Dry corrosion), Factors affecting the rate of corrosion,
+Types of corrosion-Pitting corrosion, Microbiological corrosion, Methods to
+minimize the rate of corrosion- Proper designing, Cathodic, and anodic
+protection method.
+3 Fuels and Lubricants: 07 Hrs
+Fuels: Introduction, Classification of fuel, Calorific value of a fuel,
+Characteristics of a good fuel, Solid fuel- Coal and various types of coal,
+Analysis of coal- Proximate and Ultimate analysis, Liquid fuel- Refining of
+petroleum.
+Lubricants: Introduction, classification of lubricants-Solid, Semi-solid, and
+Liquid lubricants, Properties of lubricants: Physical properties–viscosity,
+viscosity index, surface tension, Flashpoint, and Fire point, Chemicalproperties
+–acidity,saponificationvalue.
+4 Electrochemistry: Introduction, Electrical conductance, Conductance 08 Hrs
+measurement by Wheatstone bridge method, Cell constant, Conductometric
+titrations, Glass electrode and its application for pH measurement, Ostwald’s
+theory of acid-base indicator, Rechargeable batteries i) Lithium-ion battery ii)
+Lithium battery,Fuel cell(H -O ),Advantagesof fuelcell.
+2 2
+DepartmentofComputerEngineering 11
+Dr.BabasahebAmbedkarTechnologicalUniversity
+5 Instrumental Methods of Analysis: UV-Visible spectroscopy-Introduction, 07 Hrs
+Laws of absorption -Beer’s - Lambert’s law, Instrumentation and working of
+double beam spectrophotometer. Flame Photometry (Flame emission
+spectroscopy): Introduction, Principle, and Working. Chromatography:
+Introduction, Classification, Thin layer chromatography (TLC), Briefdiscussion
+onIRspectroscopy.
+Text Books:
+1. Jain P. C., Jain Monica, Engineering Chemistry, Dhanpat Rai; Sons,
+Delhi,1992.
+2. Bhal &Tuli, Textbook of Physical Chemistry, S. Chand; Company, New
+Delhi.
+3. Shikha Agarwal, Engineering Chemistry- Fundamentals and
+Applications,Cambridge Publishers- 2015.
+4. Gurudeep Chatwal and Sham Anand, Instrumental methods of Chemical
+Analysis,HimalayaPublishing House,New Delhi.
+ReferenceBooks:
+1. BarrowG.M.,Physical Chemistry,McGraw-HillPublication, NewDelhi.
+2. O. G. Palanna, Engineering Chemistry, Tata McGraw-Hill Publication,
+New Delhi.
+3. WILEY,EngineeringChemistry,Wiley India,New Delhi2014.
+4. S.S.Dara, Engineering Chemistry,McGrawHill Publication,New Delhi.
+5. Willard, Hobart H.; Merritt, Lynne L., Jr.; Dean, John A. Instrumental
+Methodsof Analysis, AmericanChemicalSociety.
+Engineering ChemistryLab (2Hrs/Week,Credit 1)
+Listof Experiments: (Perform any 9–10Experiments)
+1. Determination of Hardnessof watersamplebyEDTAmethod.
+2. Determination of Chloride content in a water sample by precipitation
+titration method.
+3. Determination of Dissolved OxygeninwaterbyIodometricmethod.
+4. Determination of Percentpurity of BleachingPowder.
+5. pH –metricTitration (Acid-Base titration)
+6. Conductometric Titration(Acid-Base titration)
+7. Surfacetension
+8. Viscosity
+9. TodeterminetheAcidityof thewatersample.
+10.TodeterminetheCalorificvalue of afuel.
+11. Determination of theAcid valueof anoil sample.
+12.Determination of theSaponificationvalue of anoilsample.
+13.Toverify Beer’s-Lambert’s law.
+14.TodeterminetheAlkalinity watersample.
+15.Determination of therate ofcorrosion ofmetal.
+DepartmentofComputerEngineering 12
+Dr.BabasahebAmbedkarTechnologicalUniversity
+16.To determine the maximum wavelengthofabsorption ofa givensolution
+bya colorimeter.
+17.Experiment onChromatography.
+DepartmentofComputerEngineering 13
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterI Examination
+Scheme Digital Electronics Scheme
+TH 3 Course Objectives: CA 20
+1. To acquaint the students with the fundamental principles of
+PR 2 MSE 20
+two-valued logic and various devices to implement logical
+operations onvariables.
+CR 4 ESE 60
+2. To lay the foundation for further studies in areas such as
+communication,VHDL,andcomputer.
+3. Understand the principles of asynchronous counters and design
+them tomeetspecificcounting requirements.
+4. Solve real-world problems related to arithmetic operations,
+code conversion, counter applications, and other digital logic
+scenarios.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Introduction: Digital signals, digital circuits, AND, OR, NOT, NAND, NOR and 07 Hrs
+Exclusive-OR operations, Booleanalgebra,examples ofICgates.
+2 Number Systems: binary, signed binary, octal hexadecimal number, binary 07 Hrs
+arithmetic, one‘s and two‘s complements arithmetic, codes, error detecting and
+correcting codes
+3 Combinational Logic Design: Standard representationsfor logic functions,kmap 07hrs
+representation of logic functions (SOP and POS forms), minimization of logical
+functionsfor min-terms andmax-terms (upto four variables),don’t careconditions
+4 Design Examples: Arithmetic Circuits, BCD-to-7 segment decoder, Code 07 Hrs
+converters. Adders and their use as subtractors, look ahead carry, ALU, Digital
+Comparator, Parity generators/checkers, Design of Multiplexers and
+Demultiplexers,and Decoders.
+5 Sequential Circuits and Systems: 1-bit memory, the circuitproperties ofBistable 07 Hrs
+latch, the clocked SR flip flop, J-K-T, and D-types flip flops, applications of flip
+flops, shift registers, applications of shift registers, serial to parallel converter,
+parallel to serialconverter, ringcounter, sequencegenerator, ripple(Asynchronous)
+counters, synchronous counters, counters design using flip flops, a special counter
+IC‘s, asynchronoussequentialcounters, applicationsofcounters.
+Text Book:
+1. R.P.Jain, ModernDigitalElectronics,McGraw Hill Education,2009.
+DepartmentofComputerEngineering 14
+Dr.BabasahebAmbedkarTechnologicalUniversity
+2. M. Morris Mano, Digital Logic and Computer Design 4th edition, Prentice
+Hallof India,2013.
+3. Anand Kumar, Fundamentals of digital circuits 1st edition, Prentice Hall of
+India,2001.
+4. Pedroni V.A., Digital Circuit Design with VHDL, Prentice Hall India, 2nd
+Edition 2001.
+Digital ElectronicsLab(2 Hrs/Week,Credit1)
+Listof Experiments:
+1. Study of gates –AND;OR; NOT;NAND;NOR;EX-OR; EX-NOR.
+2. Verification ofBoolean Theoremsusingbasicgates.
+3. Designa circuit toconvertabinarynumber to itstwo's complement representation.
+4. Designand realizeagiven functionusingK-mapsand verifyits performance.
+5. Verify
+a. Demorgan’sTheoremfor 2variables.
+b. Thesum-of product andproduct-of-sum expressionsusinguniversal gates.
+6. Designand implement
+a. FullAdder usingbasiclogic gates.
+b. Fullsubtractor usingbasiclogic gates.
+7. Implementation of4x1multiplexer usingLogicGates.
+8. Toverify thetruth tablesof S-R; J-K; Tand Dtype flip flops.
+9. Design,and Verifythe 4-BitSynchronous Counter.
+10.Design,and Verifythe 4-BitAsynchronousCounter.
+11. Designand implementationof asimpledigital system(MiniProject).
+DepartmentofComputerEngineering 15
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterI Examination
+Scheme CProgramming Scheme
+TH 1 Course Objectives: CA 60
+1. To give a broad perspective about the uses of computers in the
+PR 2 MSE -
+engineering industryandC Programming.
+2. To develop the basic concept of algorithm, algorithmic
+CR 2 ESE 40
+thinking, andflowchart.
+3. To apply C programming language to implement various
+algorithms and develop general programming concepts and
+terminology.
+4. Tomake familiar the moreadvancedfeaturesof theC language.
+5. To identify tasks in which the numerical techniqueslearned are
+applicable, apply them to write programs, and hence use
+computers effectivelyto solvethe task.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Process of programming: Editing, Compiling, Error Checking, executing, 04 Hrs
+testing, and debugging programs, IDE commands, Eclipse for C Program
+development,Flowcharts, andAlgorithms.
+2 Types, Operators, and Expressions: Variable names, Data types, sizes, 07 Hrs
+constants, declarations, arithmetic operators, relational and logical operators,
+type conversions, increment and decrement operators, bitwise operators,
+assignment operators, and expressions, conditional expressions precedence and
+order of evaluation.
+3 Control Flow: Statements and Blocks. If-else, else-if switch Loops while and 07 Hrs
+for, do-while break and continue goto and Labels; Functions and Program
+Structure: Basic of functions, functions returning non-integersexternal variables
+scope rules.
+4 Arrays in C: Initializing and accessing elements from one-dimensional arrays 07 Hrs
+and two-dimensional arrays, Initializing character arrays, and multidimensional
+arrays.
+5 Structures C: Basics of structures,structures, andfunctions arraysof structures, 07 Hrs
+Pointer in C;Pointers tointegers,characters, floats, arrays,structures.
+Text /ReferenceBooks:
+1. Brain W. Kernighan & Dennis Ritchie, The C Programming Language,
+PrenticeHall,2ndEdition, 1988.
+DepartmentofComputerEngineering 16
+Dr.BabasahebAmbedkarTechnologicalUniversity
+2. R.S. Bichkar,Programmingwith C,OrientBlackswan, 1stEdition, 2012.
+3. Herbert Schildit, C The Complete Reference, McGraw-Hill Publication,
+2000.
+4. Balguruswamy,Programming inC,McGraw Hill EducationIndiaPrivate
+Limited; Seventhedition, 2017.
+5. Yashwant Kanitkar,LetUsC, 16thEdition,BPB Publications, 2018.
+CProgramming Lab(2 Hrs /Week,Credit1)
+Atleast 10experimentsshouldbeperformed fromthefollowing list.
+Listof Experiments:
+1. Assignment onthe Flowchartandalgorithm.
+2. A Simpleprogram todisplaya “Helloworld” message onthescreen.
+3. A Program to take input from theuserand displaythevalue enteredbya
+useronscreen.
+4. Basic example for performing different C Operations using an operator.
+(With andwithout usingscanf()).
+5. BasicProgram onOperators. (Usingscanf()).
+a. Program to find and print the area, perimeter, and volume of
+geometricobjects.
+b. Program to check whether a number entered by the user is a
+Perfect number.
+6. Program to find the maximum and minimum between two numbers the
+usergives usingif-else andconditionalOperators.
+7. Program toswap two numbers.
+8. Program to print the square and factorial of an entered number using a
+whileloop.
+9. Program tocheck whethera numberisaPalindrome number.
+10.Program tocheck Armstrong number.
+11. Program tocheck and generateprime numbersupton.
+12.Program tofind the GCDoftwoentered numbers.
+13.Program tofind maximum andminimumfromnentered numbers.
+14.Program toprint alternate numbersfromnentered numbers.
+15.Program toprint addition, subtraction,andmultiplicationof Matrices.
+16.Program to find the length of the string. (With and without using the
+library function).
+17.Programs demonstrating the use of Structures, Arrays of Structures, and
+Structure containingarrays.
+18.Programs demonstrating pointers to integers, floats, char, strings,
+structures,and Arrays.
+DepartmentofComputerEngineering 17
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterI Examination
+Scheme Yoga Scheme
+TH 1 Course Objectives: CA 60
+1. To apply the techniques in yoga for self-improvement and
+PR 2 MSE -
+managingemotions,stress, andlife.
+2. Analyze the concepts of First and Second Wave Positive
+CR 2 ESE 40
+Psychologyand theirrelevancetopersonal well-being.
+3. Develop a comprehensive understanding of the synergy
+between YogicpracticesandPositivePsychology interventions.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Managing Self through Yoga, Why Positive Psychology and Yoga in this 05 Hrs
+Course? Positive Psychology: First and Second Wave, Yoga from the Lens of
+Positive Psychology, Yogic Perspective of Positive Events and Positive
+Institutions, Yogic Perspective of Governance and Micro Macro Integration of
+Life.
+2 Health and Wellbeing: Perspectives from Positive Psychology, Yoga and 06 Hrs
+Ayurveda, Human Self and Ladder of Joy: Yogic, Sankhya and Vedantic
+Perspective, TattvaBodha andIndrajaya:Ways of AttainingWellbeing,Dharmah
+Kriya, andSukhayu-Hitayu:Ways of AttainingWellbeing.
+3 Kleshas: The Obstacles on the Way of AttainingWellbeing, ShatSampatti: The 02 Hrs
+Means to SurpasstheObstaclesonthe Wayof AttainingWellbeing, Realms and
+Types of Interventions for Managing Self and Career, Food as the First
+Intervention for Managing Self, Asanas as the Intervention for Managing Self
+and Career.
+4 Prana and Typesof Pranayam, Pranayams asthe Interventionfor ManagingSelf 07 Hrs
+and Career,PratyaharaastheInterventionfor ManagingSelf andCareer.
+5 YogicIntervention for ManagingEmotions, YogicInterventionfor Making Mind 04 Hrs
+aFriend.
+Text Books:
+1. Rao, K. R., & Paranjpe, A.C. (2016), Psychologyin theIndiantradition,
+Springer India.
+2. Parker, S.(2015). Clearing thePath: TheYogaWay toClear andPleasant
+Mind.Lotus Press.
+3. Cornelissen, M. (2011). Foundations of Indian Psychology, vol. 2,
+PracticalApplications. PearsonEducationIndia.
+DepartmentofComputerEngineering 18
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Semester - II
+DepartmentofComputerEngineering 19
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterII Examination
+Scheme Probability andStatistics Scheme
+TH 3 Course Objectives: CA 20
+1. Toexplainbasicconceptsin statisticsandprobability.
+PR - MSE 20
+2. Todescribe variousprobabilistic distributions.
+3. Toapplyregression andcorrelation techniques.
+CR 3 ESE 60
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Probability Theory Definition of probability: classical, empirical, and 10 Hrs
+axiomatic approach of probability, Addition theorem of probability,
+Multiplication theorem of probability, Bayes’ theorem of inverse probability,
+Propertiesof probabilitieswithproofs, Examples.
+2 Random Variableand MathematicalExpectation: Random variables, 06 Hrs
+Probability distributions, Probabilitymassfunction, Probabilitydensityfunction,
+Mathematical expectation, Joinandmarginal probability distributions,Properties
+of expectation andvariancewith proofs.
+3 Theoretical Probability Distributions: Binomial distribution, Poisson 10 Hrs
+distribution, Normal distribution, Fitting of binomial distributions, Properties of
+binomial, Poisson and normal distributions, Relation between binomial and
+normal distributions, Relation between Poisson and normal distributions,
+Importance of normaldistribution, Examples.
+4 Correlation: Introduction, Types of correlation, Correlation and causation, 06 Hrs
+Methods of studying correlation, Karl Pearson's correlation coefficient,
+Spearman’s rankcorrelation,Coefficient, Properties ofKarl Pearson's correlation
+coefficientand Spearman’s rankcorrelation coefficient,Probable errors.
+5 Linear Regression Analysis: Introduction, Linear and non-linear regression, 06 Hrs
+Lines of regression, Derivation of regression lines of y on x and x on y, Angle
+between the regression lines, Coefficientsofregression,Theorems onregression
+coefficient,Propertiesof regressioncoefficient.
+Text Books:
+1. S. C. Gupta, Fundamentals of Statistics, Himalaya Publishing House, 7th
+Revisedand Enlarged Edition,2016.
+2. G. V. Kumbhojkar; Probability and Random Processes, C. Jamnadasand
+Co.,14thEdition, 2010.
+3. Erwin Kreyszig, Advanced Engineering Mathematics, 9th Edition, John
+Wiley & Sons,2006.
+DepartmentofComputerEngineering 20
+Dr.BabasahebAmbedkarTechnologicalUniversity
+4. Veerarajan T., Engineering Mathematics, Tata McGraw-Hill, NewDelhi,
+2010.
+5. G. Haribaskaran; Probability, Queuing Theory and Reliability
+Engineering, Laxmi Publications,2ndEdition, 2009.
+6. Murray Spiegel, John Schiller, R. ALU Srinivasan, Probability And
+Statistics,Schaum'sOutlines,4thEdition, 2013.
+DepartmentofComputerEngineering 21
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterII Examination
+Scheme CommunicationSkills Scheme
+TH 2 Course Objectives: CA 20
+1. To know and apply speaking and writing skills in professional
+PR 2 MSE 20
+and socialsituations.
+2. To Overcome Mother Tongue Influence and demonstrate a
+CR 3 ESE 60
+neutralaccent whileexercisingEnglish.
+3. To know and apply communication skills for Presentations,
+Group Discussions, andinterpersonal interactions.
+4. To know and apply grammar correctly during Speaking and
+Writing situations, especially in context with Presentations,
+Public Speaking,Report writing, andBusiness Correspondence.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Communication and Communication Processes: Introduction to 04 Hrs
+Communication, Forms, and functions of Communication, Barriers to
+Communication and Overcoming them, Verbal and Non-verbal Communication
+Reading: Introduction to Reading, Barriers to Reading, Types of Reading:
+Skimming, Scanning, Fast Reading, Strategies for Reading, Comprehension;
+Listening: Importanceof Listening,Types ofListening,BarrierstoListening.
+2 Verbal & Non-verbal Communication: Use of Language in Spoken 04 Hrs
+Communication, Principles and Practice of Group Discussion, Public Speaking
+(Addressing Small Groups and Making Presentation), Interview Techniques,
+Appropriate Use of Non-verbalCommunication,PresentationSkills, Extempore,
+Elocution.
+3 Study of Soundsin English 02 Hrs
+Introduction to phonetics, Study of Speech Organs, Study of Phonemic Script,
+Articulationof DifferentSounds inEnglish.
+4 English Grammar 05 Hrs
+Grammar:Forms of Tenses,Articles, Prepositions, Useof AuxiliariesandModal
+Auxiliaries,Synonyms and Antonyms,CommonErrors.
+5 Writing Skills, ReadingSkills &Listening Skills 04 Hrs
+Features of Good Language, Difference between Technical Style and Literary
+Style, Writing Emails, Formal and Informal English, Technical Reports; Report
+Writing: Format, Structure, and Types; Letter Writing: Types, Parts, Layouts,
+Letters and Applications, Use of Different Expressions and Style, Writing Job
+Application Letterand Resume.
+DepartmentofComputerEngineering 22
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Text Book:
+1. Mohd. Ashraf Rizvi, Communication Skills for Engineers,Tata McGraw
+Hill.
+ReferenceBooks:
+1. Sanjay Kumar, Pushp Lata, Communication Skills, Oxford University
+Press,2016.
+2. Meenakshi Raman, Sangeeta Sharma, Communication Skills, Oxford
+UniversityPress,2017.
+3. Teri Kwal Gamble, Michael Gamble, Communication Works, Tata
+McGraw Hill Education,2010.
+4. Anderson Kenneth Joan Maclean and Tony Lynch, Study Speaking: A
+Course in Spoken English for Academic Purposes. 2nd ed. 3rd pr ed.
+Cambridge: CambridgeUniversity Press,2007.
+5. Aswathappa, K. Organizational Behavior, Himalayan Publication,
+Mumbai(1991).
+6. Atreya N and Guha, Effective Credit Management, MMC School of
+Management, Mumbai (1994).
+7. Balan K. R. and Rayudu C.S., Effective Communication, Beacon New
+Delhi(1996).
+8. Bellare, Nirmala. Reading Strategies. Vols. 1 and 2. New Delhi. Oxford
+UniversityPress,1998.
+9. Bhasker, W. W. S & Prabhu, N. S.: English throughReading, Vols.1and
+2,Macmillan,1975.
+10.Black, Sam.Practical PublicRelations,E.L.B.S. London (1972).
+11. Blass, Laurie, Kathy Block, and Hannah Friesan. Creating Meaning.
+Oxford: OUP,2007.
+12.Bovee Courtland, L and Thrill, John V. Business Communication,Today
+McGraw Hill, NewYork, Taxman Publication(1989).
+CommunicationSkills Lab(2Hrs /Week,1Credit)
+Listof Experiments:
+1.Howto introduceoneself ?(02 hrs)
+2.Knowyour friend (02 hrs)
+3.Introduction to Phonemicsymbols(02 hrs)
+4.Articulationof soundsinEnglish withpropermanner (02hrs)
+5.Practice andexercises onarticulation ofsounds (02hrs)
+6.ReadPronunciations/transcriptionsfromthe dictionary (02hrs)
+7.Practice andexercises onpronunciationsof words(02 hrs)
+8.Introduction to stressandintonation (02hrs)
+9.Rapidreading sessions(02hrs)
+10.Extempore (02 hrs)
+11.Group discussion(02 hrs)
+12.Participating ina debate (02hrs)
+13.Presentationtechniques (02hrs)
+DepartmentofComputerEngineering 23
+Dr.BabasahebAmbedkarTechnologicalUniversity
+14.Interview techniques(02 hrs)
+DepartmentofComputerEngineering 24
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterII Examination
+Scheme Engineering Mathematics- II Scheme
+TH 3 Course Objectives: CA 20
+1. To know and discuss the need and use of complex variables to
+PR - MSE 20
+find roots, separate complex quantities, and establish a relation
+between circularandhyperbolic functions.
+CR 3 ESE 60
+2. To understand and solve first and higher-order differential
+equations and apply them as mathematical modeling in electric
+and mechanicalsystems.
+3. To determine the Fourier series representation of periodic
+functionsover different intervals.
+4. To Demonstrate the concept of vector differentiation and
+interpret the physical and geometrical meaning of gradient,
+divergence& curlinvariousengineering streams.
+5. To know and apply the principles of vector integration to
+transform line integral to surface integral, surface to volume
+integral & vice versa using Green’s, Stoke’s, and Gauss
+divergencetheorems.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Complex Number: Definition and geometrical representation; De-Moivre’s 07 Hrs
+theorem (without proof); Roots of complex numbers by using De-Moivre’s
+theorem; Circular functions of a complex variable – definition; Hyperbolic
+functions; Relations between circular and hyperbolic functions; Real and
+imaginary parts of circular and hyperbolic functions; Logarithm of Complex
+quantities.
+2 Ordinary Differential Equations of First Order and First Degree andTheir 07 Hrs
+Applications: Linear equations; Reducible to linear equations (Bernoulli’s
+equation); Exact differential equations; Equations reducible to exact equations;
+Applications to orthogonal trajectories, mechanical systems, and electrical
+systems.
+3 Linear Differential Equations with Constant Coefficients: Introductory 07 Hrs
+remarks - complementary function, particular integral; Rules for finding
+complementary functions and particular integrals; Method of variation of
+parameters;Cauchy’shomogeneous andLegendre’slinear equations.
+4 Fourier Series: Introductory remarks, Euler’s formula; Conditions for Fourier 07 Hrs
+series expansion: Dirichlet’s conditions; Functions having points of
+DepartmentofComputerEngineering 25
+Dr.BabasahebAmbedkarTechnologicalUniversity
+discontinuity; Changeof interval; Oddand evenfunctions expansionsofoddand
+evenperiodicfunctions; Half-rangeseries.
+5 Vector Calculus: Scalar and vector fields: Gradient, divergence, and curl; 07 Hrs
+Solenoidal and irrotational vector fields; Vector identities (statement without
+proofs); Green’s lemma, Gauss divergence theorem, and Stokes theorem
+(without proofs)
+Text Books:
+1. Higher Engineering Mathematics by B. S. Grewal, Khanna Publishers,
+New Delhi.
+2. Advanced Engineering Mathematics by Erwin Kreyszig, John Wiley &
+Sons,New York.
+3. A Course in Engineering Mathematics (Vol II) by Dr. B. B. Singh,
+SynergyKnowledgeware,Mumbai.
+4. A Text Book of Applied Mathematics (Vol I & II) by P. N. Wartikarand
+J. N.Wartikar, VidyarthiGriha Prakashan,Pune.
+5. Higher Engineering Mathematics byH.K. Dasand Er.RajnishVerma,S.
+Chand &CO. Pvt.Ltd., New Delhi.
+ReferenceBooks:
+1. Higher Engineering Mathematics by B. V. Ramana, Tata McGraw-Hill
+Publications,NewDelhi.
+2. A Text Book of Engineering Mathematics by Peter O’Neil, Thomson
+AsiaPte Ltd., Singapore.
+3. Advanced Engineering Mathematics byC. R.Wylie &L. C.Barrett, Tata
+Mcgraw-HillPublishing CompanyLtd., New Delhi.
+DepartmentofComputerEngineering 26
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterII Examination
+Scheme EngineeringPhysics Scheme
+TH 3 Course Objectives: CA 20
+1. To provide a firm grounding in thebasicphysicsprinciplesand
+PR 2 MSE 20
+concepts to resolve many Engineering and Technological
+problems.
+CR 4 ESE 60
+2. To understand and study the Physics principles behind the
+developments of engineeringmaterials.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Engineering Optics: Interference: in a thin film due to reflected light, 10Hrs
+wedge-shaped film, Newton’s Rings, Applications, Polarization: types of
+polarization, optical activity, specific rotation, and Laurentz half shade
+polarimeter, Lasers: characteristics, Gas Laser, solid state Laser, and
+semiconductor lasers, Applications of Lasers, Optical fibers: Acceptance cone,
+Numerical aperture, applications, Oscillations: free oscillations, forced
+oscillations anddamped oscillation,resonance andit’scondition.
+2 Quantum Mechanics: Wave and particle duality of radiation – de Broglie 06Hrs
+concept of matter waves – Wave function and its physical significance,
+Heisenberg’s uncertainty principle and its application – Schrodinger’s wave
+equation – eigen values and eigen functions, particle confined in one
+dimensional infinitesquare wellpotential, Introduction toquantum computing.
+3 Electromagnetism: Differential and integral calculus: Operator, Concept of 06Hrs
+gradient, divergence, and curl, Ampere’s law, Faraday law, Gauss–Divergence
+theorem, integral and differential forms of Maxwellequationsandtheirphysical
+significance, EM waves in free space. Dielectrics: polarization, Types of
+Dielectric polarization,dielectricconstant,polar, non-polardielectrics.
+4 Crystal Structure: Fundamental concepts, Crystal systems Cubic structure: 06Hrs
+Number of atoms, coordination number, packing fraction, Atomic radius,Miller
+indices, the relation between ‘ρ’ and ‘a’, Nuclear Physics: Nuclear properties
+Introduction to mass defect; packing fraction, Nuclear reaction: Q value of
+Nuclear reaction,Radioactivity –propertiesofɑ, β, and𝛾 rays,GMCounter.
+5 Physics of Advanced Materials: Types of magnetic materials, ferrites and 08Hrs
+garnets, magnetic domain and hysteresis curve,Semiconductors,conductivity of
+semiconductors,HallEffectSuperconductors: definition–Meissnereffect –type
+I &amp; II superconductors, Nanomaterials: introduction and properties –
+DepartmentofComputerEngineering 27
+Dr.BabasahebAmbedkarTechnologicalUniversity
+synthesis: top-down and bottom-up approach, Introduction to SCADA, XRD,
+FESEM, VSM,and applications.
+Text /ReferenceBooks:
+1. Introduction to Electrodynamics –DavidR. Griffiths.
+2. Concept of Modern Physics – Arthur Beizer. Tata McGraw-Hill
+Publishing Company Limited.
+3. Optics –AjoyGhatak.McGraw Hill Education(India) Pvt. Ltd.
+4. Science of Engineering Materials- C.M. Srivastava and C. Srinivasan.
+New AgeInternational Pvt. Ltd.
+5. Solid StatePhysics –A.J.Dekker.MacMillanIndia–Limited.
+6. TheFeynmanLecturesonPhysics Vol I,II, III.
+7. Introduction to solidstatephysics–CharlesKittel.John Willeyand Sons
+8. Engineering Physics – M. N. Avadhanulu and P.G. Kshirsagar.S.Chand
+and CompanyLTD.
+9. Engineering Physics - R K. Gaur and S. L. Gupta, DhanpatRai
+PublicationsPvt. Ltd.; New Delhi.
+10.Fundamental of Physics -HallidayandResnik. WileyEasternLimited.
+11. Nanotechnology: An Introduction To Synthesis, Properties, And
+Applicationsof Nanomaterials-Thomas Varghese,K. M.Balakrishna
+Engineering PhysicsLab(PR 2Hrs /Week,Credit 1)
+At least08experimentsshouldbeperformed from thefollowing list.
+1. Newton’s rings - Determination of radius of curvature of Plano-convex
+lens/wavelengthof light.
+2. Wedge Shapedfilm- Determinationof thicknessof thinwire.
+3. Half shade Polarimeter - Determination of specific rotation of optically
+active material.
+4. Laser- Determination ofwavelengthof He-Nelaser light.
+5. MagnetronTube- Determinationof ‘e/m’ ofelectrons.
+6. G. M.Counter- Determinationof operatingvoltageof G.M.tube.
+7. Crystal Plane – Study of planes with the helpof modelsrelated toMiller
+Indices.
+8. HallEffect - Determination ofHall Coefficient.
+9. Four Probe Method -Determinationof resistivityof semiconductor.
+10.Measurementof Band gapenergy ofSemiconductors.
+11. Experiment onfiber optics.
+12.B-H CurveExperiment.
+13.Experiments onSCADA.
+DepartmentofComputerEngineering 28
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterII Examination
+Scheme Object OrientedProgramming in C++ Scheme
+TH 3 Course Objectives: CA 20
+1. Toexplainthefundamental propertiesofC++.
+PR 2 MSE 20
+2. To describe the usefulness of basic OO abstractions like class,
+Methods,and Interfaces.
+CR 4 ESE 60
+3. Toapplycodereusetechniques through inheritance.
+4. To apply design OO libraries for designing UI and other
+programmatic features.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Introduction to Object Oriented Programming and Objects and Classes: 07 Hrs
+Need of object-oriented programming, The object-oriented approach,
+Characteristics of object-oriented languages, class, Objects as data types,
+Constructors andDestructor, Objectsasfunctionarguments, Returning objects.
+2 Operator Overloading and Type Conversion: Operator functions, Using 07 Hrs
+Overloaded operators (Unary and Binary), Global Operator function, Friend
+Functions, Friend Classes, Overloading Subscript operator, Overloading Shift
+operator for I/O.
+Type Conversionfor classes:Conversion Function,Conversion Constructors.
+3 Polymorphism: Types of Polymorphism, Virtual functions, Dynamic binding, 07 Hrs
+and purevirtual functions,Friend functions,this pointer.
+4 Inheritance: Derived Classes, Member access, Constructing and Destructing 07 Hrs
+Derived classes, Inheritance Types: Single, Multilevel, Multiple, Hierarchical,
+and Hybrid Inheritance.Abstract Classes,Constructors inDerivedClasses.
+5 Working with Files and Exception Handling: Classes for File Streaming 07 Hrs
+Operations, Opening and Closing Files, Detecting End-of-File, File Modes,File
+Pointer, Sequential Input and Output Operations, Updating a File, Error
+Handlingduring File Operations.
+Basic of Exception Handling, Exception Handling Mechanism, Throwing
+Mechanism, CatchingMechanism,andSpecifying Exception.
+Text Books:
+1. E. Balagurusamy, Object Oriented Programming with C++,
+McGraw-Hill Publication,6thEdition, 2013.
+2. Dr. B. B. Meshram, Object Oriented Paradigms with C++ Beginners
+Guide for CandC++, SPDPublication, 1stEdition, 2016.
+DepartmentofComputerEngineering 29
+Dr.BabasahebAmbedkarTechnologicalUniversity
+3. Rajesh R. Shukla, Object-Oriented Programming in C++, Wiley India
+Publication, 1stEdition,2008.
+ReferenceBooks:
+1. Robert Lafore, Object Oriented Programming in C++, Sams Publishing,
+4thEdition, 2001.
+2. Bjarne Stroustrup, The C++ Programming Language, Addison-Wesley
+Publication, 4thEdition,2013.
+3. P. J. Deitel, H. M. Deitel, C++ How to Program, PHI Publication, 9th
+Edition, 2012.
+4. John Hubbard, Programming with C++, Schaum‘s Outlines,
+McGraw-Hill Publication,2ndEdition, 2000.
+5. Nicolai M. Josuttis, Object-Oriented Programming in C++, Wiley
+Publication, 1stEdition,2002.
+Object Oriented Programming Lab(2Hrs/Week,Credit 1)
+Listof Experiments:
+1. Programs onOperators,Arithmetic Promotion, Method Calling.
+2. Programs ondealing withArrays.
+3. Programs onClasses: String andMath.
+4. Programs onInheritance.
+5. Programs onPolymorphism.
+6. Programs onGarbage collection,packaging,access Modifiers,andstatic
+and abstractmodifiers.
+7. Programs onInterfaces blockinitializers,finalModifiers, andstaticand
+dynamicbinding.
+8. Programs onfile handling andstream manipulation.
+9. Programs onDynamicPolymorphism.
+10.Programs onDynamicMemory Management.
+11. Programs onExceptionHandling.
+DepartmentofComputerEngineering 30
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterII Examination
+Scheme WebSite Developmentand MSOffice Scheme
+TH 1 Course Objectives: CA 60
+1. Todesign staticwebsites throughbasicHTML andCSS.
+PR 2 MSE -
+2. Toapplyto MSOfficefor office automationwork.
+CR 2 3. Tobe ableto createandshare presentations. ESE 40
+4. Tobe ableto manageand storedata inaspreadsheet.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Web Site development Essentials: Overview of Web Design Concepts, Web 07 Hrs
+Project Management Fundamentals, Web Site DevelopmentProcess,HTML and
+the Evolution of Markup languages, HTML basic tags, Web Page Layout, and
+Elements, CreateHyperlinks, CreateTables,CreateWebForms, ImageInserting
+Techniques, CreateFrames, GUIHTMLEditors, Site ContentandMetadata.
+2 Cascading Style Sheets: Cascading Style Sheets for Web pagedesign, Creating 06 Hrs
+CSS rules, Format Text with CSS, Use of CSS Selectors, Embed Style Sheets,
+and Attach External Style Sheets, Using CSS with Tables: Insert and Styling
+Tables,Import Table Data, StyleTableswith CSS, SortData inTable.
+3 Working withWord Document:Text Basics,Text Formatting,and savingfiles, 06 Hrs
+Working with Objects, Header & Footers, Bullet and Numbered lists, Tables,
+Style and Content,MergingDocuments.
+4 Working with Sheet: Introduction to the workbook, Formatting workbook, 07 Hrs
+Perform Calculations with Functions, Sort and Filter Data, Create Effective
+Charts to Present Data Visually, Protecting and Sharing the workbook, Use
+Macrosto AutomateTasks.
+5 Working with Presentation: Setting Up PowerPoint Environment, Creating 07 Hrs
+slides and applying themes, Working with bullets andnumbering, Working with
+Objects, Hyperlinks, and Action Buttons, Working With Movies and Sounds,
+Using SmartArt and Tables,AnimationandSlide Transition,Using slideMaster,
+Slide showoption.
+Text Books:
+1. HTML 5 Black Book, Covers CSS 3, JavaScript, XML, XHTML, Ajax,
+PHP, and jQuery, 2nd Edition. (English, Paperback, DT Editorial
+Services).
+DepartmentofComputerEngineering 31
+Dr.BabasahebAmbedkarTechnologicalUniversity
+ReferenceBooks:
+1. Robin Nixon, Learning PHP, MySQL & JavaScript withjQuery, CSS &
+HTML5 Paperback byO'reillyPub.
+2. E. Robson, E. Freeman, Head First HTML & CSS, O‘Reilly Media, 2nd
+Edition, 2012.
+DepartmentofComputerEngineering 32
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterII Examination
+Scheme Data Science withPython Scheme
+TH 1 Course Objectives: CA 60
+1. ToapplythebasicPython constructsfor modelingdata science
+PR 2 MSE -
+problems.
+2. ToapplyPython for dataanalysis purposes.
+CR 2 ESE 40
+3. ToapplyPython for datavisualization purposes.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Basics of Python: Introduction Python development tools Colab/Spyder/, 06 Hrs
+IDLE, Setting working Directory, Creating and saving a script file, File
+execution, clearing console, removing variables from environment, clearing
+environment Commenting script files, Variable creation, Arithmetic, andlogical
+operators,Datatypes andassociated operations.
+2 Control Structures: if-else family, for loop, for loop with if break, while loop, 06 Hrs
+Functions.
+3 Data Structures: Lists, Tuples, Dictionary, Sets, Numpy, Array, Matrix and 06 Hrs
+associatedoperations, Linear algebraand relatedoperations.
+4 Pandas data frame and data frame related operations on a dataset Reading files, 07 Hrs
+Exploratory data analysis, Data preparation and preprocessing, Data
+visualization using matplotlib and seaborn libraries Scatter plot, Line plot, Bar
+plot, Histogram,Boxplot, Pair plot.
+Case Study Regression: Predicting the price of pre-owned cars, Classification
+Classifyingpersonalincome.
+5 Introduction to dataanalysis librariessuch asScikitLearn, andTensorFlow. 04 Hrs
+Text Books:
+1. Introduction to linear algebra- byGilbertStrang.
+2. Appliedstatisticsandprobability for engineers –byDouglasOntgomery.
+3. MasteringPython for data science,Samir Madhavan.
+DepartmentofComputerEngineering 33
+Dr.BabasahebAmbedkarTechnologicalUniversity
+DataScience withPython Lab(2 Hrs/Week,Credit1)
+Listof Experiments:
+Python:
+1. Write a program topurposefullyraise IndentationError andCorrectit.
+2. Write a program to compute distance between two points taking input
+from theuser(Pythagorean Theorem).
+3. Using a for loop, write a program that prints outthedecimal equivalents
+of 1/2, 1/3,1/4, ...,1/10.
+4. Write a program usinga for loopthat loopsover asequence.
+5. Write a program using a while loop that asks the user for a number, and
+prints acountdown fromthat number tozero.
+6. Write a program to count the numbers of characters in the string and
+store themin adictionarydata structure.
+7. Write a program combine_liststhat combinestheselistsinto adictionary.
+8. Write a program tocomputethe numberofcharacters, wordsand linesin
+a file.
+9. Find mean, median, modefor the givenset of numbersinalist.
+10.Write a function reverse to reverse a list. Without using the reverse
+function.
+Data Science:
+1. Download, install and explore the features of NumPy, SciPy, Jupyter,
+Statsmodels andPandas packages.
+2. Working with Numpyarrays.
+3. Working with Pandas data frames.
+4. Reading data from text files, Excel and the web and exploring various
+commands for doing descriptiveanalytics ontheIris dataset.
+5. Use the diabetes data set from UCI and Pima Indians Diabetes data set
+for performing the following:
+a. Univariate analysis: Frequency, Mean, Median, Mode, Variance,
+StandardDeviation,Skewness andKurtosis.
+b. Also compare the results of the above analysis for the two data
+sets.
+6. Applyand explore variousplotting functionsonUCI data sets.
+a. Normalcurves
+b. Density andcontourplots
+c. Correlation andscatterplots
+d. Histograms
+e. Three dimensional plotting
+7. Visualizing GeographicData withBasemap.
+DepartmentofComputerEngineering 34
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching SemesterII Examination
+Scheme Hindustani Music Scheme
+TH - Course Objectives: CA 60
+1. To appreciate the diversity and uniqueness in Hindusthani
+PR 2 MSE -
+Music
+2. UnderstandingRaga ConceptsandClassification.
+CR 1 ESE 40
+3. Study of Different MusicalInstruments.
+4. Toexplore thePrinciples ofTala andLaya.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Hindustani Music - A World of Colour, Romance, and History, Classical or 05 Hrs
+Shastriya – What’s in a Name!, Dhrupad, Khayal and Instrumental Music – A
+Bird’s-eye View.
+Hindustani Music as Raga Sangeet, The Textual Tradition, Swara and Shruti:
+Tone andMicrotone, Swara andShruti inthe TextualTradition.
+Tanpura – The King of Overtones, Entering the World of Raga – Raga and
+Swara, The World of Raga–2: Strong andWeak Notes,TheWorld of Raga–3:
+Ornament, TheWorld of Raga –4:Paths ofaRaga,Ragaand TimeAssociation
+2 Raga Lakshana or Features of Raga, Defining Raga, Classification of Ragas – 06 Hrs
+the Mela or Thaat System, Classification of Ragas – the Raagaanga System,
+Classificationof Ragas –the RagaRaginisystem.
+Extending the RagaCorpus–Winds fromtheSouth, Extending theRagaCorpus
+– Jod Ragas, Principles of Time in Hindustani Music – Tala and Laya, Some
+Aspects of Tala and a Few Important Tala-s, Tabla as Keeperof Tala inKhayal,
+Khayal-A CompositionalForm, SomeContemporaryComposersof Khayal.
+3 The Vilambit Khayal Improvisation in Khayal: Elements of Raga Vistaar., The 06 Hrs
+Eight Limbs of Ashtanga of Khayal and the nature of Tabla accompaniment., A
+TypicalKhayalPresentation, RagaProfilesas Captured inBandish
+Gharanas of HindustaniMusic –Introduction
+Gharanas of HindustaniMusic –Early Masters
+Gharanas of HindustaniMusic –TwentiethCenturymasters
+Gharanas of HindustaniMusic – Melodicaccompanimentin Khayal
+TheHarmonium asasolo andaccompanyinginstrument.
+DepartmentofComputerEngineering 35
+Dr.BabasahebAmbedkarTechnologicalUniversity
+4 Dhrupad: style and structure, alaap, compositional forms, song texts The 07 Hrs
+Enchanting World of Thumri
+Instrumental Music – an Introduction TheSarod: A LecturedemonstrationbyPt
+Suresh Vyas.
+TheSitar: ALecture demonstration byDrSupriya Shah
+TheArt of Tabla:GuestLecturesbyDrAneesh Pradhan
+Bhatkhandeand Paluskar- The20thCenturyReformersof HindustaniMusic.
+HindustaniMusicin aWorld ofClick-baits andaMillion Views.
+Text /ReferenceBooks:
+1. Music Contexts: A Concise Dictionary of Hindustani Music by Ashok
+Ranade, BibliophileSouth Asia, 2006
+2. Keywords and Concepts: Hindustani Classical Music by Ashok Ranade,
+Promilla, 2012
+3. Music In India: The Classical Traditions – Bonnie C. Wade, Manohar
+Publishers,and Distributors,revised edition2021
+4. Lost world of Hindustani Music by Kumar Prasad Mukherjee, Penguin
+India,2006Sourcesonthe internet:
+5. https://www.swarganga.org/ - for briefdiscussions onarangeof topicsin
+HindustaniMusic.
+6. www.parrikar.org–contains curatedragaclipsandragadescriptions
+7. Category:Hindustanimusicterminology -Wikipedia
+8. https://mohannadkarni.org includesconcertreviews, musicianprofiles
+9. Pillars of Hindustani music: Devadhara, Bī. Āra: Free Download,
+Borrow,and Streaming:InternetArchive
+10. Microsoft Word- RichardWiddess - RagaMarch06.doc(soas.ac.uk)
+11. For guidedlistening:
+a. Aneesh Pradhan's articles on Scroll.in: Aneesh Pradhan | Scroll.
+in
+b. Curated exhibits on Google Arts and Culture: Archive of Indian
+Music, Bangalore, India — Google Arts & Culture and Baithak
+Foundation, Pune,India—GoogleArts &Culture.
+DepartmentofComputerEngineering 36
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching ExitCourse Examination
+Scheme MobileApplication Developmentfor iOSDevices Scheme
+TH 1 Course Objectives: CA 60
+1. Tofacilitate studentstounderstand iOsSDK.
+PR 6 MSE 40
+2. To help students to gain a basic understanding of iOs
+application development.
+CR 4 ESE -
+3. To inculcate working knowledge of the iOS Studio
+developmenttool.
+COURSE CONTENT
+Unit
+Topic Hours
+No
+1 Swift (Constants and Variables,Data Types,Operators, ControlFlow), Xcodeand 06 Hrs
+Xcode Playgrounds,InterfaceBuilder,Using API ReferenceDocumentation.
+2 Swift (Strings, Functions, Structures, Classes, Collections, Loops), Controls, 06 Hrs
+Events,Views,Images,View Controllers, StackViews, AutoLayout
+3 Swift (Optionals, Type Casting, Guard, Scope, Enumerations), Segues, 06 Hrs
+Navigation,Tab Bars,ViewController LifeCycle
+4 Swift (Protocols), App Lifecycle, Model-View-Controller, Scroll Views, Table 06 Hrs
+Views,Simple DataPersistence,System-Provided ViewControllers
+5 Swift (Closures, Extensions), UI Animation, HTTP and URL fetching, JSON 06 Hrs
+Decoding, Concurrency AR Apps (3D Scenes, Detecting Planes, User
+Interactions, ImageRecognition)
+ReferenceBooks:
+1. Vandad Nahavandipoor, iOS 10 Swift Programming Cookbook, O'Reilly
+Media,1stEdition,2015.
+2. Craig Clayton, iOS 10 Programming for Beginners, Packt Publishing, 1st
+Edition, 2016.
+3. Dan Pilone, Tracey Pilone, Head First iPhone and iPad Development,
+O'ReillyMedia,3rdEdition, 2013.
+DepartmentofComputerEngineering 37
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching ExitCourse Examination
+Scheme MobileApplication Developmentfor AndroidDevices Scheme
+TH 1 Course Objectives: CA 60
+1. Tofacilitate studentstounderstand androidSDK.
+PR 6 MSE 40
+2. To help students to gain a basic understanding of Android
+application development.
+CR 4 ESE -
+3. To inculcate working knowledge of the Android Studio
+developmenttool.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Introduction to Android: The Android Platform, Android SDK, Eclipse 02 Hrs
+Installation, Android Installation, Building your First Android application,
+UnderstandingAnatomyof AndroidApplication,Android Manifestfile.
+2 Android Application Design Essentials: Anatomy of an Android application, 02 Hrs
+Android terminologies, Application Context, Activities, Services, Intents,
+Receiving and Broadcasting Intents, Android Manifest File and its common
+settings,Using IntentFilter, Permissions.
+3 Android User Interface Design Essentials: User Interface Screen Elements, 02 Hrs
+Designing UserInterfaces withLayouts,Drawing, andWorking withAnimation.
+4 Testing Android applications, Publishing Android applications, Using Android 02 Hrs
+preferences, Managing Application resources in a hierarchy, and working with
+different typesof resources.
+5 Using Common Android APIs: Using Android Data and Storage APIs, 02 Hrs
+Managing data using Sqlite, Sharing Data between Applications with Content
+Providers, Using Android Networking APIs, Using Android Web APIs, Using
+Android Telephony APIs, DeployingAndroid Applicationstothe World.
+Text Book:
+1. Lauren Darcey and Shane Conder, “Android Wireless Application
+Development,”Pearson Education,2nded. (2011)
+ReferenceBook:
+1. Reto Meier, “Professional Android 2 Application Development”, Wiley
+IndiaPvt Ltd.
+2. MarkL Murphy,“Beginning Android,” WileyIndiaPvt Ltd.
+3. Barry Burd; Android Application Development All in one for Dummies,
+Edition: I.
+DepartmentofComputerEngineering 38
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Listof Experiments:
+1. Install Android Studio andRunHello World
+2. First Interactive UI
+3. Using differentLayouts
+4. Working with TextviewElements
+5. Createand Start Activities
+6. ActivityLifecycle andSavingState
+7. Using theDebugger
+8. User InputControls
+9. Menus
+10.ScreenNavigationUsingthe App BarandTabs
+11. Createa RecyclerView
+12.Drawables, Themes,andStyles
+13.Supporting landscape,multiple screensizes
+14.Createan AsyncTask
+15.BroadcastReceiver
+16.Transferring dataefficiently(Job Scheduler)
+17.Querying theSQLitedatabase andthe basicsofSQLite and MySQL
+18.Adding,Updating, andDeletingContentinAPP usingSQLite Database
+19.Use aloader withacontentprovider
+20.SendDatato theServer usingPHPand MySQL
+21.Publish Your App
+22.Project
+DepartmentofComputerEngineering 39
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching ExitCourse Examination
+Scheme Drone Technology Scheme
+TH 1 Course Objectives: CA 60
+1. Tounderstandthebasicsof drone concepts.
+PR 6 MSE 40
+2. To learn and understand the fundamentals of drone design,
+fabrication,and programming.
+CR 4 ESE -
+3. Toimpart knowledgeof flying andoperationof drones.
+4. Toknow aboutthe variousapplicationsof drones.
+5. Tounderstandthesafety risksandguidelines offlying safely.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 Introduction to Drones: Definition and history of drones, Types of drones and 02 Hrs
+their applications, Drone components and terminology, Regulations and
+Guidelines for droneusage.
+2 Drone Design and Assembly: Design considerations for drone airframe and 02 Hrs
+propulsion systems, Selecting and assembling drone components such as motors,
+batteries, flightcontrollers,cameras,Basic wiring,and solderingtechniques.
+3 Drone Motors and ESC: Working, Types: Brush and Brushless Motors, motor 02 Hrs
+sizing and identification, mounting patterns, thread size, Thrust to Weight ratio,
+KVratings,advancedmotor selection, Electronic SpeedController(ESC).
+4 Flight Mechanics and Dynamics: Basic principles of flight mechanics, flight 02 Hrs
+controller board, Selection of drone controller with example, Factors affecting
+drone flightperformance andefficiency.
+5 Applications of Drone: Overview of commercial and industrial drone 02 Hrs
+applications, Case studies and examples of successful drone deployments,
+GPS-based navigation systems, Drone Camera Systems, Agro application, Drone
+Delivery,Future trendsanddevelopments inthe drone industry.
+Text Books:
+1. M. LaFay,BuildingDrones for Dummies,JohnWiley &Sons,Inc., n.d.
+2. E. Tooley, Practical Drones: Building, Programming, and Applications,
+Apress,2021.
+3. D. Levy, Drone Programming: A Guide to Code Your Own Drones,Packt
+Publishing, n.d.
+4. S. K.Kopparthy,Drone Technology:TheoryandPractice, Springer, 2020.
+5. P. Horowitz and W. Hill, The Art of Electronics, Cambridge University
+Press,2015.
+DepartmentofComputerEngineering 40
+Dr.BabasahebAmbedkarTechnologicalUniversity
+6. K. Sundar andR.V. Rajakumar, Multicopters:Principles andApplications,
+Springer,2021
+ReferenceBooks:
+1. D. Saxby, Drone Aerial Photography and Video: Techniques and Stories
+from theField, Cengage Learning,2018.
+2. D. McLeod, Getting Started with Drone: How to Build, Fly, and Program
+Your OwnDrone,Apress,2019.
+3. M. A. Banks, Building and Flying Electric Model Aircraft, O'Reilly
+Media,Inc., 2014.
+4. G. C. Camara Leal, Flying Robots: An Introduction to Autonomous
+AerospaceSystems, Springer,2017.
+Drone Technology Lab
+Listof Experiments:
+1. Study of DroneFrame
+2. Study of Motor
+3. Study of ESC
+4. Study of Flight Controller
+5. Learn Soldering Techniques
+6. Assembling Drone
+7. DroneFlight Control
+DepartmentofComputerEngineering 41
+Dr.BabasahebAmbedkarTechnologicalUniversity
+Teaching ExitCourse Examination
+Scheme Entrepreneurship: Startup Scheme
+TH 1 Course Objectives: CA 60
+1. Toanalyze various techniquestodevelop aproductprototype.
+PR 6 MSE 40
+2. Conduct effective interviews with potential customers to
+develop your customerpersonas.
+CR 4 ESE -
+3. To create and describe a value proposition for a specific
+product.
+4. To develop a go-to-market (GTM) plan, and determine key
+metrics,suchascustomer acquisition costs(CACs).
+5. Topresenta viable profitmodel for aspecificproduct.
+6. To apply the four-step entrepreneurship framework to a final
+capstone project.
+7. To learn Entrepreneurship best practices, and avoid common
+pitfalls.
+COURSE CONTENT
+Unit
+Topic Hours
+No.
+1 The Challenge of the Future, Party Like it’s 1999? Value Systems, The Last 05 Hrs
+MoverAdvantage.
+2 TheMechanics of Mafia, Thiel’sLaw, Follow TheMoney, ThePitch. 06 Hrs
+3 If YouBuildIt, Will They Come?AfterWeb 2.0, Secrets, Warand Peace. 02 Hrs
+4 You Are Not A Lottery Ticket, Seeing Green, Back to the Future, Decoding 07 Hrs
+Ourselves.
+5 Deep Thought, Founder asVictim, Founderas God,Stagnationor singularity? 04 Hrs
+Text Books:
+1. Thiel, Peter, Masters, Blake; Zero to one: notes on startups or how to
+build thefuture; New York:Crown Business,2014.
+DepartmentofComputerEngineering 42

@@ -1,0 +1,19 @@
+# Copy to a separately reviewed production config only after explicit approval.
+# Do not replace wrangler.toml: that file intentionally targets the isolated QA resources.
+name = "noteshub-production"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "tmp/noteshub-deploy"
+
+[[kv_namespaces]]
+binding = "PAYMENT_KV"
+id = "<production-kv-namespace-id>"
+preview_id = "<production-preview-kv-namespace-id>"
+
+[[d1_databases]]
+binding = "PAYMENT_DB"
+database_name = "noteshub-payment-ledger-production"
+database_id = "<production-d1-database-id>"
+
+[[r2_buckets]]
+binding = "PROTECTED_ASSETS"
+bucket_name = "noteshub-protected-production"

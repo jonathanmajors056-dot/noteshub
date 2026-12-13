@@ -1,0 +1,25 @@
+{
+  "university": "Dr. Babasaheb Ambedkar Technological University",
+  "program": "B.Tech First Year, Common to All Branches",
+  "scope": "Affiliated colleges",
+  "effectiveAcademicYear": "2024-25",
+  "officialIndex": "https://dbatu.ac.in/syllabus-2/",
+  "officialSyllabusPage": "https://dbatu.ac.in/first-year-common-to-all-b-tech/",
+  "masterPdf": {
+    "url": "https://dbatu.ac.in/wp-content/uploads/2024/09/First-Year-B.Tech-syllabus-common-to-all-Branches_for-Affiliated-Institutes_as-per-NEP_w.e.f._2024-25.pdf",
+    "localPath": "pdf/syllabus/DBATU_First-Year_Common_2024-25.pdf"
+  },
+  "subjects": [
+    {"code": "24AF1000BS101", "abbreviation": "M1", "name": "Engineering Mathematics-I", "semester": "I", "masterPdfPages": "15-16", "localPdf": "pdf/syllabus/M1_Engineering_Mathematics-I.pdf"},
+    {"code": "24AF2EGRES204", "abbreviation": "EG", "name": "Engineering Graphics", "semester": "II", "masterPdfPages": "38-39", "localPdf": "pdf/syllabus/EG_Engineering_Graphics.pdf"},
+    {"code": "24AF1EMES104", "abbreviation": "E Mechanics", "name": "Engineering Mechanics", "semester": "I", "masterPdfPages": "20-21", "localPdf": "pdf/syllabus/E_Mechanics_Engineering_Mechanics.pdf"},
+    {"code": "24AF1CHEBS102", "abbreviation": "EC", "name": "Engineering Chemistry", "semester": "I", "masterPdfPages": "17-18", "localPdf": "pdf/syllabus/EC_Engineering_Chemistry.pdf"},
+    {"code": "24AF1000VS109", "abbreviation": "CS", "name": "Communication Skills", "semester": "I", "masterPdfPages": "28-29", "localPdf": "pdf/syllabus/CS_Communication_Skills.pdf"},
+    {"code": "24AF1000BS201", "abbreviation": "M2", "name": "Engineering Mathematics-II", "semester": "II", "masterPdfPages": "33-34", "localPdf": "pdf/syllabus/M2_Engineering_Mathematics-II.pdf"},
+    {"code": "24AF1000ES206", "abbreviation": "BEEE", "name": "Basic Electrical and Electronics Engineering", "semester": "II", "masterPdfPages": "41-42", "localPdf": "pdf/syllabus/BEEE_Basic_Electrical_and_Electronics_Engineering.pdf"},
+    {"code": "24AF2CMEES208", "abbreviation": "BCME", "name": "Basic Civil and Mechanical Engineering", "semester": "II", "masterPdfPages": "44-45", "localPdf": "pdf/syllabus/BCME_Basic_Civil_and_Mechanical_Engineering.pdf"},
+    {"code": "24AF1EEEES209", "abbreviation": "EEE", "name": "Energy and Environmental Engineering", "semester": "II", "masterPdfPages": "46-47", "localPdf": "pdf/syllabus/EEE_Energy_and_Environmental_Engineering.pdf"},
+    {"code": "24AF2PHYBS202", "abbreviation": "EP", "name": "Engineering Physics", "semester": "II", "masterPdfPages": "35-36", "localPdf": "pdf/syllabus/EP_Engineering_Physics.pdf"},
+    {"code": "24AF1000ES106", "abbreviation": "CPC", "name": "Programming for Problem Solving", "semester": "I", "masterPdfPages": "23-24", "localPdf": "pdf/syllabus/CPC_Programming_for_Problem_Solving.pdf"}
+  ]
+}
