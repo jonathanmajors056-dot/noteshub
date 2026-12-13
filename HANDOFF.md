@@ -39,11 +39,10 @@ Updated: 2026-12-13
 
 ## Codex Cloud
 
-- Created a saved environment named noteshub for the private repo jonathanmajors056-dot/noteshub, ref main, mount path noteshub. Environment ID: 72cb97bf-82bc-4256-be2b-f7297d9d1fbd~asenvcfg_e0b2f63a2eb88191a999951ec50f5985.
-- The environment listing reports status ready but runnable false. The Default environment remains runnable and has no repository attached.
-- After the user approved the NotesHub-only repo access, the setup UI created the environment but returned Error starting chat (HTTP 409). The Settings page then remained loading. No Cloud shell, dependency install, or Cloud preparation run has been verified.
-- Diagnostics on 2026-12-13: the official OpenAI status page reported All Systems Operational; the newest public Codex Cloud incident (Dec 7) was marked Resolved. The HTTP 409 was not explained by a currently active public incident.
-- Next: retry onboarding for the existing environment in Settings -> Codex Cloud -> Environments. Once it becomes runnable, start a Cloud task for this repo and run npm ci and python scripts/prepare_noteshub_deploy.py.
+- Published, runnable Cloud environment `noteshub` uses only the private `jonathanmajors056-dot/noteshub` repository on `main`, mounted at `noteshub`. Active environment ID: `72cb97bf-82bc-4256-be2b-f7297d9d1fbd~asenvcfg_56cbe09b05e08191b1394907f624c375`.
+- Cloud configuration pins Node.js 24.14.0 and npm 11.9.0, installs with `npm ci`, and includes Python 3. It allows package manager domains and the one approved asset host `noteshub-theta-dun.vercel.app`; unrestricted internet remains off. No environment secrets or variables are set.
+- Cloud verification fast-forwarded a clean checkout to `cab747a494b0a1278023c1ef68c9152f8bf074a8`, ran `npm ci`, and successfully ran `python3 scripts/prepare_noteshub_deploy.py` (11 PDFs). HTTP checks returned 200 for the NotesHub root and a syllabus PDF. `npm run test:noteshub`, `npm test`, `npm run typecheck`, and `npm run build` passed; the Next.js build generated 25 static pages. The temporary port 8080 preview server was stopped and the Cloud checkout is clean.
+- An older duplicate `noteshub` config with ID `72cb97bf-82bc-4256-be2b-f7297d9d1fbd~asenvcfg_e0b2f63a2eb88191a999951ec50f5985` still reports `runnable:false`; leave it until the replacement stays verified, then retire that duplicate. Default remains unchanged and has no repositories attached.
 
 ## Current task checkpoint
 
@@ -51,5 +50,6 @@ Updated: 2026-12-13
 - Completed: safely published the initial Windows setup to main and started the handoff sync check from that commit.
 - Completed: end-to-end task branch sync verified. The Windows script published codex/handoff-sync-check, and a fresh clone resumed it at commit 420a3f6479fecd1d4ca8dba980616a3ae5a71a44 with a clean working tree.
 - Completed: local Wrangler Pages preview, app tests, typecheck, lint, build, and npm audit (zero vulnerabilities) passed after dependency updates.
-- Incomplete: the Codex Cloud repository config exists, but it is not runnable and Cloud execution has not been verified. HTTP 409 persists at the onboarding UI.
+- Completed: the published Codex Cloud environment is runnable and passed sync, dependency installation, preparation, HTTP, test, typecheck, and build verification on commit `cab747a`.
+- Follow up: retire the older non-runnable duplicate Cloud environment after confirmation; it is separate from the verified runnable environment.
 - No production deployment or secret configuration was performed.
