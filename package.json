@@ -22,6 +22,9 @@
     "load:razorpay": "node scripts/load-test-razorpay.mjs",
     "validate:production": "node scripts/validate-production-config.mjs",
     "test:noteshub": "node scripts/test-noteshub-v2.mjs",
+    "noteshub:prepare": "python scripts/prepare_noteshub_deploy.py",
+    "noteshub:dev": "wrangler pages dev tmp/noteshub-deploy --ip 127.0.0.1 --port 8789",
+    "noteshub:local": "npm run noteshub:prepare && npm run noteshub:dev",
     "audit:noteshub": "node scripts/audit-noteshub-content.mjs",
     "verify:noteshub": "node scripts/verify-noteshub-notes.mjs",
     "score:noteshub": "node scripts/score-noteshub-notes.mjs",
@@ -38,7 +41,6 @@
   "dependencies": {
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.5.0",
-    "@sentry/nextjs": "^10.69.0",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.117.3",
     "@upstash/ratelimit": "^2.2.0",
@@ -66,6 +68,7 @@
     "postcss": "^8.5.25",
     "tailwindcss": "^4.2.2",
     "tsx": "^4.23.13",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "wrangler": "4.173.1"
   }
 }

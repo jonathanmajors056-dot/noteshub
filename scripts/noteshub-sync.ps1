@@ -101,9 +101,10 @@ try {
             }
         }
 
-        $upstream = & git rev-parse --abbrev-ref --symbolic-full-name '@{u}' 2>$null
-        if ($LASTEXITCODE -ne 0 -or -not $upstream) {
-            throw 'Current branch has no upstream. Publish it with -Action Publish before resuming on another machine.'
+        $upstream = Get-GitText -GitArgs @('rev-parse', '--abbrev-ref', '--symbolic-full-name', '@{u}')
+        $expectedUpstream = "origin/$targetBranch"
+        if ($upstream -ne $expectedUpstream) {
+            throw "Branch '$targetBranch' tracks '$upstream', expected '$expectedUpstream'. No merge was attempted."
         }
         Invoke-Git -GitArgs @('merge', '--ff-only', '@{u}')
         Write-Output "Resumed '$targetBranch' from $upstream with fast-forward only."

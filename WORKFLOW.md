@@ -6,7 +6,13 @@ The private GitHub repository jonathanmajors056-dot/noteshub is the shared sourc
 
 ## Start and resume
 
-Install Node.js 24.14.x and Python 3, clone the repository, then run npm ci. Read AGENTS.md, EXECUTION_STATE.md, HANDOFF.md, and DEPLOYMENT.md.
+Install Git, Node.js 24.14.x, npm 11.9.0, Python 3, and clone the private repo. Run pwsh -File scripts/noteshub-bootstrap.ps1 -Branch main. Pass -GitHubUsername <authorized-login> if using another GitHub account. Read AGENTS.md, EXECUTION_STATE.md, HANDOFF.md, and DEPLOYMENT.md.
+
+Start the local Pages app, including Cloudflare Pages Functions, with:
+
+    npm run noteshub:local
+
+It serves on 127.0.0.1:8789 and does not deploy to Cloudflare.
 
 For an existing clean checkout:
 

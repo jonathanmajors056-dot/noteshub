@@ -1,6 +1,7 @@
 node_modules/
 .next/
 .wrangler/
+.dev.vars*
 *.tsbuildinfo
 app-legacy/
 components-legacy/

@@ -11,6 +11,12 @@ Use Node.js 24.14.x, Python 3, and the committed npm lockfile:
 
 This prepares files only. It does not deploy or alter QA or production bindings.
 
+To run the prepared Pages app and its Functions locally:
+
+    npm run noteshub:local
+
+This rebuilds tmp/noteshub-deploy/ and starts Wrangler on 127.0.0.1:8789 using local bindings. It does not deploy. Local-only secrets may be placed in .dev.vars; that file pattern is ignored by Git.
+
 ## Environments and release safety
 
 - wrangler.toml describes the repository's non-production/QA bindings. Review it before any Cloudflare command.

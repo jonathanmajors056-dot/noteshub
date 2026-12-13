@@ -22,6 +22,7 @@ This private repository, jonathanmajors056-dot/noteshub, is the source of truth 
 ## Shared-machine workflow
 
 - Use pwsh -File scripts/noteshub-sync.ps1 -Action Resume before continuing work. Use -Branch codex/<task> to resume a pushed task branch on another machine.
+- For a fresh clone, use pwsh -File scripts/noteshub-bootstrap.ps1 -Branch main. Pass -GitHubUsername <authorized-login> when the machine uses a different GitHub account.
 - Start new work with pwsh -File scripts/noteshub-sync.ps1 -Action Start -Branch codex/<task>.
 - Keep one active editor per task branch. At handoff, update HANDOFF.md, commit the changes, then use -Action Publish to push the current branch.
 - The sync script only fast-forwards and performs ordinary pushes. It refuses dirty trees, diverged branches, and implicit overwrites. Do not bypass those checks with reset, force-push, or automatic stash operations; preserve the work and resolve the conflict explicitly.

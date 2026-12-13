@@ -17,6 +17,7 @@ const config = [
       "server/**",
       "backend/reality-engine/**",
       "public/**/*.js",
+      "noteshub-source/index.js",
       "deck-dom.html",
       "sciloop-*.js",
       "sciloopUnityBridge.js",
