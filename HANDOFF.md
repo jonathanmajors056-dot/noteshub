@@ -43,5 +43,6 @@ The saved Codex Cloud Default environment is currently runnable, but its saved c
 
 - Completed: private repository access, dedicated Windows clone, lockfile install, and deploy-preparation script.
 - Completed: safely published the initial Windows setup to main and started the handoff sync check from that commit.
-- In progress: verify that a second checkout can fetch and resume the published branch; then configure and verify the Codex Cloud repository attachment.
+- Completed: end-to-end task branch sync verified. The Windows script published codex/handoff-sync-check, and a fresh clone resumed it at commit 420a3f6479fecd1d4ca8dba980616a3ae5a71a44 with a clean working tree.
+- Next: configure and verify the Codex Cloud repository attachment.
 - No production deployment or secret configuration was performed.
