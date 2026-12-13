@@ -16,3 +16,4 @@
 - Running `bash scripts/verify-free.sh` in this Windows workspace failed before the script started because WSL has no installed Linux distribution. No repository mutation occurred.
 - Independent local Ollama recovery succeeded on loopback `127.0.0.1:11435` without downloading a model. The installed catalog included Qwen 4B/8B and Qwen Coder 7B options; `qwen3:4b-instruct` was selected for the bounded task.
 - Actual repository-scoped local analysis completed through `/api/chat` in 14,962 ms: 1,142 prompt tokens, 155 generated tokens. Ollama logs confirmed CUDA on the RTX 3050 and approximately 49 generated tokens/second. The model returned structured release-risk and deterministic-check recommendations; output was advisory and not accepted as release proof.
+- After synchronizing remote OMEGA work at `2267668` and local evidence at `c254c84`, `npm run test:noteshub`, typecheck, lint and diff checks all passed on clean `codex/omega`.
