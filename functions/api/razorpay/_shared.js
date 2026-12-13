@@ -6,6 +6,17 @@ export const TEST_PRODUCT = Object.freeze({
   description: "NotesHub Test Mode checkout",
 });
 
+// The free release permits only explicitly enabled, isolated Test Mode orders.
+// Keep existing-order verification, refunds and reconciliation independent.
+export function checkoutEnabled(env, request) {
+  if (env.CHECKOUT_ENABLED !== "true" || env.RAZORPAY_MODE !== "test") return false;
+  if (!/^rzp_test_[A-Za-z0-9]+$/.test(env.RAZORPAY_KEY_ID) || !env.RAZORPAY_KEY_SECRET) return false;
+  if (!env.PAYMENT_DB || !env.PAYMENT_KV || !request) return false;
+  const { hostname, protocol } = new URL(request.url);
+  if (hostname === "127.0.0.1" || hostname === "localhost" || hostname === "[::1]") return true;
+  return protocol === "https:" && (hostname === "noteshub-qa.pages.dev" || hostname.endsWith(".noteshub-qa.pages.dev"));
+}
+
 export function getPaymentProduct(env) {
   const mode = env.RAZORPAY_MODE || "test";
   if (mode === "test") return TEST_PRODUCT;
