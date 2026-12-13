@@ -15,7 +15,7 @@ Updated: 2026-12-13
 - Production D1 exists and remote read-only schema inspection found payment, entitlement and reconciliation tables.
 - Production KV namespace `PAYMENT_KV_PRODUCTION` and R2 bucket `noteshub-protected-production` exist.
 - Production Pages metadata lists encrypted secrets: `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`, `RECONCILIATION_JOB_SECRET`, `SUPABASE_PUBLISHABLE_KEY`, and `SUPABASE_URL`.
-- Read-only R2 object check confirmed `DBATU_Engineering_Mechanics_Question_Bank_60.pdf` is absent from the production bucket.
+- The repository generator created `output/pdf/DBATU_Engineering_Mechanics_Question_Bank_60.pdf` (51,934 bytes); remote R2 upload and remote read-back for the exact protected key both succeeded.
 
 ## Local compute
 
