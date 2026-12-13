@@ -21,3 +21,4 @@
 - Fixed `scripts/prepare_free.py` to read/write UTF-8 explicitly on Windows; free release preparation now passes.
 - `scripts/test-omega-browser.py` passed against the local free release at both 1366x768 and 360x800: 11 subjects, 11 subject PDFs plus master, 55 worked sections, 18 practice sets, search, progress isolation/reload, free UI, and PDF fallback without storage.
 - Free candidate deployed to QA Pages as `https://9dbbcdb1.noteshub-qa.pages.dev` with alias `https://codex-omega-free.noteshub-qa.pages.dev`; root and `/guide.json` returned 200. `/api/razorpay/config` returned 503, confirming checkout fails closed in the free candidate.
+- The full Playwright verifier passed against the public free alias at 1366x768 and 360x800: 11 subjects, 11 subject PDFs plus master, 55 worked sections, 18 practice sets, search, progress isolation/reload, and PDF fallback.
