@@ -7,3 +7,10 @@
 - Local Wrangler used placeholder Request.cf metadata because the remote lookup failed. Dashboard, admin and protected content returned 401. Config and order returned 503 with checkout disabled. This does not validate deployed bindings.
 - Delta verified 1366×768 and touch 360×800 Chromium, subject selection, all 55 sections, search, progress persistence and isolation, file identity, and storage and download failures. No physical Android testing.
 - Integrated dfb2fd9 passed bash scripts/verify-free.sh with exit 0. npm ci installed 615 packages. Both preparations passed. Index validation counted 39 numerical checks. NotesHub, learning, student tools, 14 checkout gate tests, simulated Razorpay logic, local Pages, lint, typecheck, production build (25 pages), static exclusions and both browser profiles passed. The initial HTTP readiness probe retried while the server started. The script completed with no tracked changes. No GitHub Actions run or remote QA validation is claimed.
+
+## Independent recovery checkpoint
+
+- GitHub synchronization completed: local `codex/omega` was reconciled with remote OMEGA work and pushed at merge commit `2267668`.
+- Codex Cloud inventory reports the saved `noteshub` environment as runnable and attached to `main`; the available app tool surface did not expose a valid cloud command-runner target, so no cloud task execution is claimed.
+- Local Ollama `0.40.19` is installed, but multiple existing processes caused the loopback `/api/tags` probe to time out. A supported process restart was rejected by the terminal policy; no model task or download is claimed.
+- Running `bash scripts/verify-free.sh` in this Windows workspace failed before the script started because WSL has no installed Linux distribution. No repository mutation occurred.
