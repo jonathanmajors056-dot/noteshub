@@ -42,5 +42,6 @@ The saved Codex Cloud Default environment is currently runnable, but its saved c
 ## Current task checkpoint
 
 - Completed: private repository access, dedicated Windows clone, lockfile install, and deploy-preparation script.
-- Next: configure and verify a Codex Cloud task/environment attached to this repository; then verify a published task branch can be resumed and fast-forwarded safely from another checkout.
+- Completed: safely published the initial Windows setup to main and started the handoff sync check from that commit.
+- In progress: verify that a second checkout can fetch and resume the published branch; then configure and verify the Codex Cloud repository attachment.
 - No production deployment or secret configuration was performed.
