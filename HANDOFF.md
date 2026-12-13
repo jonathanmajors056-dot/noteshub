@@ -52,4 +52,5 @@ Updated: 2026-12-13
 - Completed: local Wrangler Pages preview, app tests, typecheck, lint, build, and npm audit (zero vulnerabilities) passed after dependency updates.
 - Completed: the published Codex Cloud environment is runnable and passed sync, dependency installation, preparation, HTTP, test, typecheck, and build verification on commit `cab747a`.
 - Completed: retired the older non-runnable duplicate after verifying the replacement; only one runnable NotesHub environment remains.
+- Non-blocking local housekeeping: `%TEMP%\NotesHubSyncVerify` is a clean clone of this private repository on `codex/handoff-sync-check`, one commit behind `origin` and with zero unpushed commits. The exact path was verified under `%TEMP%`; terminal policy rejected the authorized deletion, and the supported escalation request was unavailable because approval policy is `Never`. The clone is outside the repository and does not affect NotesHub or Cloud.
 - No production deployment or secret configuration was performed.
